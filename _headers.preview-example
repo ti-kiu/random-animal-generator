@@ -1,0 +1,4 @@
+# Example only. Do not use this file for a production launch on randomanimalgenerator.one.
+# If a preview host is deployed later, preview responses should include:
+/*
+  X-Robots-Tag: noindex, nofollow
