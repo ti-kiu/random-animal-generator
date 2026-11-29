@@ -1,18 +1,23 @@
 # Random Animal Generator — W1 实现包
 
-**Status: this site is not launched.** DNS for `randomanimalgenerator.one` is not pointed at this tree. Do not deploy, do not change DNS, and do not submit the sitemap or Google Search Console. While any `PLACEHOLDER` fact remains in the site (HTML, comments, or JSON), this tree must not be deployed. Before any future launch, run `python3 docs/assert-no-unverified-marker.py`.
-
 英文界面的静态站点。本目录是实现包，不是设计真源。请不要改 `../pipeline/design/`。
 
 **本站尚未上线。** 公开域名 `randomanimalgenerator.one` 尚未指向本站点。不要把本地预览当成生产发布。
 
-若全站（含 HTML 注释与 JSON）仍出现未核实标记 `PLACEHOLDER`，**不得部署**。发布前请先运行：
+上线前必须先运行下面的断言，并且必须通过（退出码 0）。检查失败时**不得部署**。
 
 ```bash
 python3 docs/assert-no-unverified-marker.py
 ```
 
-断言脚本会扫描本实现包；`README.md` 与断言脚本自身因需要写明这条规则而被排除。检查失败时退出码为 1。
+该脚本会：
+
+- 扫描本实现包，确认不存在未核实标记 `PLACEHOLDER`（含 HTML 注释与 JSON）。`README.md` 与断言脚本自身因需要写明这条规则而被排除。
+- 检查 `data/animals.json` 中每一条都有 `fact_text`、`https` 出处（`fact_source_url`）、图片作者（`credit.author`）和许可（`credit.license`），以及 Commons 文件页（`credit.filePage`）。缺出处、缺作者或缺许可会直接构建失败，不能靠页面静默写成 “Unknown author” 或 “licence not recorded”。
+
+## 预览域名 noindex
+
+部署到 `*.pages.dev` 或等价预览域名时，响应必须带上 `X-Robots-Tag: noindex`。配置示例见 `_headers.preview-example`。不要把该文件复制成会随正式站一起上线的 `_headers`，也不要给正式域名 `randomanimalgenerator.one` 加全局 meta robots `noindex` 或全局 `X-Robots-Tag: noindex`。
 
 ## 范围（W1）
 

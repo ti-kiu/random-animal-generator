@@ -349,18 +349,19 @@
 |---|---|
 | Local filename | `hippopotamus.jpg` |
 | Category | mammals |
-| Author | Unknown author |
+| Author | Pedroserafin |
 | Licence | Public domain |
 | Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
-| Source / file page | https://commons.wikimedia.org/wiki/File%3AHippopotamus_amphibius.jpg |
-| Original file URL | https://upload.wikimedia.org/wikipedia/commons/f/fa/Hippopotamus_amphibius.jpg |
-| Adaptation | None recorded |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AHippopotamus_%40_Barcelona_zoo.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/2/2b/Hippopotamus_%40_Barcelona_zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. |
 | Download date | 2026-11-29 |
-| SHA-256 | `ee6b4053d81090b913b07940faf94debac7fe487de0fc7b4c84418b0ce1143e0` |
-| Visible credit | Photo: Unknown author / Public domain (Wikimedia Commons) |
+| SHA-256 | `03dfa882506a2580dc879eb176f8a1f3a130ef94602285327038323aadcb6d1b` |
+| Visible credit | Photo: Pedroserafin / Public domain (Wikimedia Commons) |
 | Fact | This bulky, partly aquatic mammal is native to sub-Saharan Africa. |
 | Fact source | https://en.wikipedia.org/wiki/Hippopotamus |
 | Fact checked | 2026-11-29 |
+
 
 ### Plains zebra (`plains-zebra`)
 
@@ -1717,18 +1718,19 @@
 |---|---|
 | Local filename | `tuatara.jpg` |
 | Category | reptiles |
-| Author | Unknown author |
+| Author | TimVickers |
 | Licence | Public domain |
 | Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
-| Source / file page | https://commons.wikimedia.org/wiki/File%3ATuatara_southland_museum_invercargill_new_zealand.jpg |
-| Original file URL | https://upload.wikimedia.org/wikipedia/commons/8/84/Tuatara_southland_museum_invercargill_new_zealand.jpg |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ASphenodon_punctatus_%281%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/c/c7/Sphenodon_punctatus_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
 | Adaptation | Scaled from the original file. |
 | Download date | 2026-11-29 |
-| SHA-256 | `c163f752cb336bda80e7176489d308d8911699d33bf45d67f4a5925e92dc8038` |
-| Visible credit | Photo: Unknown author / Public domain (Wikimedia Commons) |
+| SHA-256 | `a9f2c1aa9933d19fb52ae407af01c391a0794a4bf643abaace04aa655557d3cd` |
+| Visible credit | Photo: TimVickers / Public domain (Wikimedia Commons) |
 | Fact | A reptile endemic to New Zealand, it is the only living member of an ancient order otherwise known from fossils. |
 | Fact source | https://en.wikipedia.org/wiki/Tuatara |
 | Fact checked | 2026-11-29 |
+
 
 ### Woolly mammoth (`woolly-mammoth`)
 

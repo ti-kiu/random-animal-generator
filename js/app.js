@@ -196,14 +196,20 @@
 
   function creditHTML(animal) {
     var c = animal.credit || {};
-    var author = c.author || "Unknown author";
-    var license = c.license || "licence not recorded";
+    var author = (c.author || "").trim();
+    var license = (c.license || "").trim();
     var filePage = c.filePage || "";
     function linked(text) {
       if (filePage) {
         return '<a href="' + escapeAttr(filePage) + '">' + escapeHtml(text) + "</a>";
       }
       return escapeHtml(text);
+    }
+    // Missing author or licence must fail the deploy assertion, not be filled in here.
+    if (!author || !license) {
+      return filePage
+        ? 'Photo: <a href="' + escapeAttr(filePage) + '">Wikimedia Commons</a>'
+        : "Photo: Wikimedia Commons";
     }
     return "Photo: " + linked(author) + " / " + linked(license) + " (Wikimedia Commons)";
   }
@@ -223,7 +229,7 @@
     rerollBtn = document.getElementById("btn-reroll");
     saveBtn = document.getElementById("btn-save");
     shareBtn = document.getElementById("btn-share");
-    if (rerollBtn) rerollBtn.addEventListener("click", function () { generate({ push: true }); });
+    if (rerollBtn) rerollBtn.addEventListener("click", function () { generate(); });
     if (saveBtn) saveBtn.addEventListener("click", saveCurrent);
     if (shareBtn) shareBtn.addEventListener("click", shareCurrent);
   }
@@ -344,8 +350,8 @@
       return;
     }
     showAnimal(next, { animate: true });
-    if (opts.push) pushURL(true);
-    else replaceURL(true);
+    // Re-roll and Generate replace the current history entry; they must not add one.
+    replaceURL(true);
   }
 
   function saveCurrent() {
@@ -466,9 +472,19 @@
     return false;
   }
 
+  function shortcutTargetIsExcluded(target) {
+    var el = target;
+    if (!el || el === document.body || el === document.documentElement) return false;
+    if (el.isContentEditable) return true;
+    var tag = (el.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select" || tag === "button") return true;
+    if (el.closest && el.closest("button, input, textarea, select, [contenteditable='true']")) return true;
+    return false;
+  }
+
   function bind() {
-    if (generateBtn) generateBtn.addEventListener("click", function () { generate({ push: true }); });
-    if (rerollBtn) rerollBtn.addEventListener("click", function () { generate({ push: true }); });
+    if (generateBtn) generateBtn.addEventListener("click", function () { generate(); });
+    if (rerollBtn) rerollBtn.addEventListener("click", function () { generate(); });
     if (saveBtn) saveBtn.addEventListener("click", saveCurrent);
     if (shareBtn) shareBtn.addEventListener("click", shareCurrent);
 
@@ -479,7 +495,6 @@
         var filter = normalizeFilter(chip.getAttribute("data-filter"));
         if (filter === currentFilter && !emptyMode) {
           setFilterUI(filter);
-          pushURL(!!current);
           return;
         }
         currentFilter = filter;
@@ -522,7 +537,7 @@
         if (isModifiedClick(event)) return;
         event.preventDefault();
         if (tool) tool.focus({ preventScroll: false });
-        generate({ push: true });
+        generate();
         if (tool) tool.scrollIntoView({ block: "start" });
       });
     }
@@ -530,10 +545,11 @@
     document.addEventListener("keydown", function (event) {
       if (!toolIsActive()) return;
       if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (shortcutTargetIsExcluded(event.target)) return;
       var key = event.key;
       if (key === " " || key === "Spacebar") {
         event.preventDefault();
-        generate({ push: true });
+        generate();
       } else if (key === "s" || key === "S") {
         event.preventDefault();
         shareCurrent();
