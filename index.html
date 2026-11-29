@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Random Animal Generator — Random Animal, Animal Wheel &amp; Animal Picker</title>
+  <meta name="description" content="Generate a random animal with a licensed picture, an English name, and a short fact. Filter by type, then re-roll, save on this device, or share a link.">
+  <link rel="canonical" href="https://randomanimalgenerator.one/">
+  <meta property="og:title" content="Random Animal Generator — Random Animal, Animal Wheel &amp; Animal Picker">
+  <meta property="og:description" content="Generate a random animal with a licensed picture, an English name, and a short fact. Filter by type, then re-roll, save on this device, or share a link.">
+  <meta property="og:image" content="https://randomanimalgenerator.one/assets/animals/red-fox-alaska-smith.jpg">
+  <meta property="og:url" content="https://randomanimalgenerator.one/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- WebApplication only. Do not add FAQPage, Offer, or aggregateRating.
+       Public host: randomanimalgenerator.one. Preview hosts should be noindex (SEO stage). Confirm no leftover [DOMAIN] token before launch. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Random Animal Generator",
+  "url": "https://randomanimalgenerator.one/",
+  "description": "Generate a random animal with a licensed picture, an English name, and a short fact. Filter by type, then re-roll, save on this device, or share a link.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true
+}
+  </script>
+</head>
+<body class="page-home view-card">
+  <!-- Default result already shown. Plate photo is a Wikimedia Commons red fox (CC BY-SA 2.0). See data/image-attribution.md. -->
+  <a class="skip" href="#tool">Skip to the tool</a>
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a class="brand" href="/" aria-label="Random Animal Generator home">
+        <img class="brand-mark" src="assets/mark.svg" width="28" height="16" alt="">
+        <span class="brand-name">Random Animal Generator</span>
+      </a>
+      <div class="view-toggle">
+        <span class="view-label" id="view-label">View</span>
+        <div class="view-switch" role="radiogroup" aria-labelledby="view-label" aria-label="Switch between card view and wheel view">
+          <a class="view-opt" id="view-card" href="/" role="radio" aria-checked="true" aria-current="true">Card</a>
+          <a class="view-opt" id="view-wheel" href="/?view=wheel" role="radio" aria-checked="false">Wheel</a>
+        </div>
+        <p class="view-hint">Card or wheel view — same page, same animals.</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Random Animal Generator</h1>
+          <div class="tool-controls">
+            <div class="filter-block">
+              <span class="filter-label" id="filter-label">Filter</span>
+              <div class="chips" role="radiogroup" aria-labelledby="filter-label">
+                <a class="chip is-selected" data-filter="all" href="/" role="radio" aria-checked="true" aria-current="true">All</a>
+                <a class="chip" data-filter="mammals" href="/?filter=mammals" role="radio" aria-checked="false">Mammals</a>
+                <a class="chip" data-filter="birds" href="/?filter=birds" role="radio" aria-checked="false">Birds</a>
+                <a class="chip" data-filter="ocean" href="/?filter=ocean" role="radio" aria-checked="false">Ocean</a>
+                <a class="chip" data-filter="reptiles" href="/?filter=reptiles" role="radio" aria-checked="false">Reptiles</a>
+                <a class="chip" data-filter="extinct" href="/?filter=extinct" role="radio" aria-checked="false">Extinct</a>
+              </div>
+            </div>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate an animal</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="assets/animals/red-fox-alaska-smith.jpg" width="1920" height="1388" alt="Red fox">
+              </div>
+            <p class="result-name" id="result-name">Red fox</p>
+            <p class="result-fact" id="result-fact">Among living carnivores, this fox occurs naturally across more of the Northern Hemisphere than any other species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_fox">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">Gregory &quot;Slobirdr&quot; Smith</a> / <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+      <section class="below" aria-label="About this tool">
+        <div class="wrap">
+          <div class="block" id="ways">
+            <h2>Ways to use a random animal</h2>
+            <p>Use a result as a starting point for a drawing, a classroom activity, or a story. This version is a free tool. It does not create an account and does not show ads.</p>
+            <p>Want to use it like a spinner for a draw? This same tool is your animal wheel spinner.</p>
+            <div class="use-grid">
+              <div class="use-case">
+                <span class="use-index" aria-hidden="true">01</span>
+                <h3>Artists</h3>
+                <p>Generate an animal and use the picture and the name as a drawing prompt. Re-roll until you want to sketch what you see. Save a result on this device, or share a link so you can return to the same animal.</p>
+              </div>
+              <div class="use-case">
+                <span class="use-index" aria-hidden="true">02</span>
+                <h3>Classrooms</h3>
+                <p>Artists, teachers, and writers can use a result as a prompt. Some people may use the tool in a classroom — for a warm-up, a writing spark, or a short research task. The short fact is for interest only. If you need a fact for teaching, confirm it with a reliable source.</p>
+              </div>
+              <div class="use-case">
+                <span class="use-index" aria-hidden="true">03</span>
+                <h3>Writers and tabletop games</h3>
+                <p>Use a random animal for writing, a character detail, or a creature in a tabletop or role-playing session. The result is a starting point, not a finished story and not a game.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="block" id="how">
+            <h2>How it works</h2>
+            <ol class="how-list">
+              <li>An animal is already on the page when you open it. You do not have to click first.</li>
+              <li>Leave the filter on All, or choose Mammals, Birds, Ocean, Reptiles, or Extinct. The address bar updates to match your filter.</li>
+              <li>Press Generate an animal or Re-roll to get another one. On a keyboard, press Space to re-roll and S to share.</li>
+              <li>Each result shows a licensed picture, the English name, and one short fact taken from the animal's Wikipedia article — sometimes a measurement like weight, sometimes a description of where it lives — with a Source link so you can check it.</li>
+              <li>Save stores the result on this device only. Share copies a link that opens the same animal.</li>
+            </ol>
+            <p>The generator draws from a curated library of licensed pictures. It is not an AI image generator, and it does not create a new picture on demand.</p>
+            <p>Wheel is a view mode on this page. It does not change the title, the page path, or the library. It is not a separate spinner-wheel product or game.</p>
+          </div>
+
+          <div class="block" id="pictures">
+            <h2>About the pictures</h2>
+            <p>Images are used under their stated licences. Check the credit on the result before you reuse an image. You do not receive the copyright in the picture.</p>
+            <p>Sources and licences are listed on every result.</p>
+          </div>
+
+          <div class="block" id="not">
+            <h2>What this tool is not</h2>
+            <p>This site is not an official scientific database. Names and short facts may be simplified, incomplete, or out of date. Confirm a fact before you use it for teaching, publishing, or research.</p>
+            <p>This version does not show ads and does not create accounts.</p>
+          </div>
+
+          <div class="block" id="more">
+            <h2>More random animals</h2>
+            <p class="lead-line">Try another filter on this generator:</p>
+            <ul class="internal-links">
+              <li><a href="/?filter=mammals">Random mammals</a></li>
+              <li><a href="/?filter=birds">Random birds</a></li>
+              <li><a href="/?filter=ocean">Random ocean animals</a></li>
+            </ul>
+          </div>
+
+          <div class="block" id="faq">
+            <h2>Common questions</h2>
+            <dl class="faq">
+              <dt>Is this an AI image generator?</dt>
+              <dd>No. This tool shows a preselected, licensed picture from a curated library. It does not create a new image with AI.</dd>
+              <dt>Is the tool free?</dt>
+              <dd>Yes. This version is a free tool. You can generate, filter, re-roll, save on this device, and share a link. There is no account to create.</dd>
+              <dt>Can I reuse the pictures?</dt>
+              <dd>Only under each image’s stated licence. Check the credit on the result before you reuse a picture. You do not receive the copyright in the image.</dd>
+              <dt>What does Wheel view do?</dt>
+              <dd>Wheel is a view mode on this page. You still get a random animal from the same library. It is not a separate game or spinner-wheel site.</dd>
+              <dt>Are the short facts accurate?</dt>
+              <dd>They are short facts for inspiration and general interest. They may be simplified or out of date. Confirm a fact with a reliable source if you need it for teaching, publishing, or research.</dd>
+            </dl>
+          </div>
+
+          <div class="block" id="end-cta">
+            <a class="cta-back" id="cta-back" href="#tool">Generate an animal</a>
+          </div>
+        </div>
+      </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Random Animal Generator</p>
+      <nav class="footer-nav" aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

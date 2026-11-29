@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://randomanimalgenerator.one/data/animals.schema.json",
+  "title": "Random Animal Generator library",
+  "type": "object",
+  "required": ["version", "updated", "animals"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string" },
+    "updated": { "type": "string" },
+    "notes": { "type": "string" },
+    "animals": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/animal" }
+    }
+  },
+  "$defs": {
+    "animal": {
+      "type": "object",
+      "required": ["slug", "name", "category", "image", "alt", "fact_text", "fact_source_url", "fact_checked_date", "credit"],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "category": { "type": "string", "enum": ["mammals", "birds", "ocean", "reptiles", "extinct"] },
+        "isDefault": { "type": "boolean" },
+        "image": { "type": "string" },
+        "imageWidth": { "type": "integer", "minimum": 1 },
+        "imageHeight": { "type": "integer", "minimum": 1 },
+        "alt": { "type": "string" },
+        "fact_text": { "type": "string", "minLength": 1 },
+        "fact_source_url": { "type": "string", "minLength": 1 },
+        "fact_checked_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "credit": {
+          "type": "object",
+          "required": ["author", "license", "licenseUrl", "filePage"],
+          "properties": {
+            "author": { "type": "string" },
+            "license": { "type": "string" },
+            "licenseUrl": { "type": "string" },
+            "filePage": { "type": "string" },
+            "originalFileUrl": { "type": "string" },
+            "adaptation": { "type": "string" },
+            "downloadDate": { "type": "string" },
+            "captureNote": { "type": "string" },
+            "sha256": { "type": "string" }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  }
+}
