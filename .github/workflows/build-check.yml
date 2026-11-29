@@ -1,0 +1,26 @@
+name: Build check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  assert-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Assert library and unverified-fact markers
+        run: python docs/assert-no-unverified-marker.py
+
+      - name: Build dist
+        run: python docs/build-dist.py
+
+      # Do not add a job that deploys to production or changes DNS.
