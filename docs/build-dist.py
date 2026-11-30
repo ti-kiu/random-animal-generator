@@ -19,6 +19,9 @@ PUBLIC_FILES = (
     "404.html",
     "privacy.html",
     "terms.html",
+    "favicon.ico",
+    "favicon.svg",
+    "apple-touch-icon.png",
     "robots.txt",
     "sitemap.xml",
 )
