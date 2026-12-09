@@ -26,7 +26,7 @@ GitHub Actions 工作流 `.github/workflows/build-check.yml` 会在 pull request
 
 ## 构建输出目录 `dist/`
 
-`python3 docs/build-dist.py` 会生成 `dist/`，只包含必须公开的文件：`index.html`、`404.html`、`privacy.html`、`terms.html`、`css/`、`js/`、`fonts/`、`assets/`、`data/`、`robots.txt`、`sitemap.xml`。
+`python3 docs/build-dist.py` 会生成 `dist/`，只包含必须公开的文件：`index.html`、`404.html`、`privacy.html`、`terms.html`、`css/`、`js/`、`fonts/`、`assets/`、`data/`、`robots.txt`、`sitemap.xml`，以及目录页 `wheel/`、`mammals/`、`birds/`、`ocean/`、`reptiles/`、`extinct/`、`animals/`（各含 `index.html`）。目录页由 `python3 docs/build-pages.py` 从动物库和 `docs/essays/` 生成；改库或改说明后先跑它，再构建 `dist/`。
 
 下列内容留在仓库里，**不要**打进 `dist/`：`docs/`、`screenshots/`、`README.md`、`_headers.preview-example`、`_source-images/`（原图）。`dist/` 只是构建产物，可由脚本随时重建。
 
@@ -53,8 +53,9 @@ python3 docs/compress-images.py
 
 ## 范围（W1）
 
-- 页面：`/`、`/privacy`、`/terms`
-- 不做：`/hybrid-animal-generator`、独立 `/wheel`、Credits、登录、上传、支付、广告
+- 页面：`/`、`/wheel/`、`/mammals/`、`/birds/`、`/ocean/`、`/reptiles/`、`/extinct/`、`/animals/`、`/privacy`、`/terms`
+- W1 最初写过不做独立 `/wheel`。站主后来明确要求该页，以及上面的分类页和总表，以这次要求为准
+- 不做：`/hybrid-animal-generator`、Credits、登录、上传、支付、广告
 - 在独立核对完成前：不要配置 DNS、不要部署、不要提交 sitemap 或 GSC
 
 ## 本地预览
@@ -68,8 +69,13 @@ python3 docs/preview-server.py --port 8080
 然后打开：
 
 - http://127.0.0.1:8080/
-- http://127.0.0.1:8080/?view=wheel
-- http://127.0.0.1:8080/?filter=mammals
+- http://127.0.0.1:8080/wheel/
+- http://127.0.0.1:8080/mammals/
+- http://127.0.0.1:8080/birds/
+- http://127.0.0.1:8080/ocean/
+- http://127.0.0.1:8080/reptiles/
+- http://127.0.0.1:8080/extinct/
+- http://127.0.0.1:8080/animals/
 - http://127.0.0.1:8080/privacy
 - http://127.0.0.1:8080/terms
 

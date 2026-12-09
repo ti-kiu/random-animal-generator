@@ -7,6 +7,8 @@ repository and are not copied into `dist/`.
 """
 from __future__ import annotations
 
+import html
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -26,6 +28,34 @@ PUBLIC_FILES = (
     "sitemap.xml",
 )
 PUBLIC_DIRS = ("css", "js", "fonts", "assets", "data")
+PUBLIC_PAGE_DIRS = (
+    "wheel",
+    "mammals",
+    "birds",
+    "ocean",
+    "reptiles",
+    "extinct",
+    "animals",
+)
+PAGE_TITLES = {
+    "wheel": "Animal Wheel — Random Animal Wheel",
+    "mammals": "Random Mammal Generator — Mammals with a Licensed Photo & One Fact",
+    "birds": "Random Bird Generator — Birds with a Licensed Photo & One Fact",
+    "ocean": "Random Ocean Animals — Ocean Animals with Licensed Photos",
+    "reptiles": "Random Reptile Generator — Reptiles with a Licensed Photo & One Fact",
+    "extinct": "Extinct Animals — Licensed Pictures and One Fact Each",
+    "animals": "Random Animal List — Animals with Pictures",
+}
+PAGE_H1 = {
+    "wheel": "Animal Wheel",
+    "mammals": "Random Mammal Generator",
+    "birds": "Random Bird Generator",
+    "ocean": "Random Ocean Animals",
+    "reptiles": "Random Reptile Generator",
+    "extinct": "Extinct Animals",
+    "animals": "Random Animal List",
+}
+HOME_TITLE = "Random Animal Generator — Random Animal with a Licensed Photo & One Fact"
 FORBIDDEN_NAMES = {
     "docs",
     "screenshots",
@@ -49,6 +79,18 @@ def copy_tree(src: Path, dest: Path) -> None:
         dest,
         ignore=shutil.ignore_patterns(".DS_Store", "__pycache__", "*.pyc"),
     )
+
+
+def _tag_text(document: str, pattern: str) -> str:
+    match = re.search(pattern, document, re.S)
+    if not match:
+        return ""
+    return html.unescape(re.sub(r"<[^>]+>", "", match.group(1))).strip()
+
+
+def _word_count(fragment: str) -> int:
+    text = html.unescape(re.sub(r"<[^>]+>", " ", fragment))
+    return len(text.split())
 
 
 def verify() -> list[str]:
@@ -83,6 +125,54 @@ def verify() -> list[str]:
         errors.append("WebP over 150KB: " + ", ".join(p.name for p in overs))
     if og.is_file() and og.stat().st_size > 150_000:
         errors.append(f"og:image JPEG over 150KB: {og.stat().st_size} bytes")
+    home = (DIST / "index.html").read_text(encoding="utf-8") if (DIST / "index.html").is_file() else ""
+    if home:
+        if _tag_text(home, r"<title>(.*?)</title>") != HOME_TITLE:
+            errors.append("homepage title is not the licensed-photo title")
+        if _tag_text(home, r'<meta property="og:title" content="(.*?)">') != HOME_TITLE:
+            errors.append("homepage og:title is not the licensed-photo title")
+        if 'href="/favicon.svg"' not in home:
+            errors.append("homepage favicon link missing")
+        if "/?filter=" in home or "/?view=wheel" in home:
+            errors.append("homepage still links to a filter or wheel query URL")
+    sitemap = (DIST / "sitemap.xml").read_text(encoding="utf-8") if (DIST / "sitemap.xml").is_file() else ""
+    for name in PUBLIC_PAGE_DIRS:
+        page = DIST / name / "index.html"
+        if not page.is_file():
+            errors.append(f"missing {name}/index.html")
+            continue
+        document = page.read_text(encoding="utf-8")
+        canonical = f"https://randomanimalgenerator.one/{name}/"
+        if f'<link rel="canonical" href="{canonical}">' not in document:
+            errors.append(f"{name}: canonical is not {canonical}")
+        if canonical not in sitemap:
+            errors.append(f"sitemap missing {canonical}")
+        if re.search(r"noindex", document, re.I):
+            errors.append(f"{name}: noindex on a production page")
+        if 'href="/favicon.svg"' not in document:
+            errors.append(f"{name}: favicon link missing")
+        if _tag_text(document, r"<title>(.*?)</title>") != PAGE_TITLES[name]:
+            errors.append(f"{name}: unexpected title")
+        if _tag_text(document, r"<h1\b[^>]*>(.*?)</h1>") != PAGE_H1[name]:
+            errors.append(f"{name}: unexpected h1")
+        if name in {"birds", "mammals", "reptiles", "extinct", "ocean"}:
+            if "?filter=" in document or "?view=" in document:
+                errors.append(f"{name}: query filter or view URL in the page")
+            if 'data-lock-path="true"' not in document:
+                errors.append(f"{name}: missing data-lock-path")
+            if f'data-default-filter="{name}"' not in document:
+                errors.append(f"{name}: missing locked category")
+            if "view-switch" in document or 'class="chip' in document:
+                errors.append(f"{name}: wheel switch or filter chips are present")
+            if 'id="btn-generate"' not in document:
+                errors.append(f"{name}: missing generate button")
+        copy = re.search(r'<div class="category-copy">(.*?)</div>', document, re.S)
+        if not copy:
+            errors.append(f"{name}: missing category description")
+        else:
+            words = _word_count(copy.group(1))
+            if not 200 <= words <= 300:
+                errors.append(f"{name}: category description is {words} words; need 200–300")
     return errors
 
 
@@ -95,10 +185,16 @@ def main() -> int:
         if not (ROOT / name).is_dir():
             print(f"Source directory missing: {name}", file=sys.stderr)
             return 1
+    for name in PUBLIC_PAGE_DIRS:
+        if not (ROOT / name / "index.html").is_file():
+            print(f"Source page missing: {name}/index.html", file=sys.stderr)
+            return 1
     clear_dist()
     for name in PUBLIC_FILES:
         shutil.copy2(ROOT / name, DIST / name)
     for name in PUBLIC_DIRS:
+        copy_tree(ROOT / name, DIST / name)
+    for name in PUBLIC_PAGE_DIRS:
         copy_tree(ROOT / name, DIST / name)
     errors = verify()
     if errors:

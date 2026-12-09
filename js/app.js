@@ -2,7 +2,15 @@
   "use strict";
 
   var PUBLIC_ORIGIN = "https://randomanimalgenerator.one";
-  var LIBRARY_URL = "data/animals.json";
+  var LIBRARY_URL = "/data/animals.json";
+  var FILTER_PAGES = {
+    all: "/",
+    mammals: "/mammals/",
+    birds: "/birds/",
+    ocean: "/ocean/",
+    reptiles: "/reptiles/",
+    extinct: "/extinct/"
+  };
   var SAVE_KEY = "rag-saved-animals-v1";
   var FILTERS = ["all", "mammals", "birds", "ocean", "reptiles", "extinct"];
 
@@ -28,6 +36,26 @@
   var tool = document.getElementById("tool");
 
   function $(sel, root) { return (root || document).querySelector(sel); }
+
+  function assetUrl(path) {
+    if (!path) return "";
+    var value = String(path);
+    if (value.charAt(0) === "/" || value.indexOf("https://") === 0 || value.indexOf("http://") === 0) {
+      return value;
+    }
+    return "/" + value.replace(/^\.\//, "");
+  }
+
+  function pageDefaultView() {
+    var body = document.body;
+    if (body && body.getAttribute("data-default-view") === "wheel") return "wheel";
+    return "card";
+  }
+
+  function locksPath() {
+    var body = document.body;
+    return !!(body && body.getAttribute("data-lock-path") === "true");
+  }
 
   function escapeHtml(str) {
     return String(str)
@@ -75,7 +103,21 @@
     return choices[Math.floor(Math.random() * choices.length)];
   }
 
+  function pageDefaultFilter() {
+    var body = document.body;
+    var value = body && body.getAttribute("data-default-filter");
+    if (!value || value === "all" || FILTERS.indexOf(value) < 0) return "";
+    return value;
+  }
+
   function shareUrlFor(animal, filter) {
+    var locked = pageDefaultFilter();
+    // A category page shares that page plus the animal. It does not add ?filter=.
+    if (locked) {
+      var url = new URL("/" + locked + "/", PUBLIC_ORIGIN);
+      if (animal) url.searchParams.set("animal", animal.slug);
+      return url.toString();
+    }
     var url = new URL("/", PUBLIC_ORIGIN);
     if (animal) url.searchParams.set("animal", animal.slug);
     if (filter && filter !== "all") url.searchParams.set("filter", filter);
@@ -96,6 +138,10 @@
   }
 
   function replaceURL(includeAnimal) {
+    if (locksPath()) {
+      syncChromeHrefs();
+      return;
+    }
     var path = pathForState({
       animal: current,
       filter: currentFilter,
@@ -109,6 +155,10 @@
   }
 
   function pushURL(includeAnimal) {
+    if (locksPath()) {
+      syncChromeHrefs();
+      return;
+    }
     var path = pathForState({
       animal: current,
       filter: currentFilter,
@@ -122,23 +172,14 @@
   }
 
   function syncChromeHrefs() {
-    var base = function (extra) {
-      var params = new URLSearchParams();
-      if (current && extra.animal) params.set("animal", current.slug);
-      var filter = extra.filter != null ? extra.filter : currentFilter;
-      var view = extra.view != null ? extra.view : currentView;
-      if (filter && filter !== "all") params.set("filter", filter);
-      if (view && view !== "card") params.set("view", view);
-      var qs = params.toString();
-      return qs ? ("/?" + qs) : "/";
-    };
     document.querySelectorAll(".chip[data-filter]").forEach(function (chip) {
-      chip.setAttribute("href", base({ filter: chip.getAttribute("data-filter"), view: currentView }));
+      var filter = chip.getAttribute("data-filter") || "all";
+      chip.setAttribute("href", FILTER_PAGES[filter] || "/");
     });
     var card = document.getElementById("view-card");
     var wheel = document.getElementById("view-wheel");
-    if (card) card.setAttribute("href", base({ filter: currentFilter, view: "card" }));
-    if (wheel) wheel.setAttribute("href", base({ filter: currentFilter, view: "wheel" }));
+    if (card) card.setAttribute("href", "/");
+    if (wheel) wheel.setAttribute("href", "/wheel/");
   }
 
   function setFilterUI(filter) {
@@ -272,7 +313,7 @@
       clearStatus();
     }
 
-    var src = animal.image;
+    var src = assetUrl(animal.image);
     var existing = frame.querySelector("img.result-art");
     if (opts.reuseImage && existing && existing.getAttribute("src") === src && existing.naturalWidth) {
       img = existing;
@@ -423,8 +464,10 @@
   function applyFromLocation(opts) {
     opts = opts || {};
     var params = new URLSearchParams(location.search);
-    var filter = normalizeFilter(params.get("filter"));
-    var view = normalizeView(params.get("view"));
+    var lockedFilter = pageDefaultFilter();
+    var filter = lockedFilter || normalizeFilter(params.get("filter"));
+    var viewParam = params.get("view");
+    var view = lockedFilter ? "card" : (viewParam ? normalizeView(viewParam) : pageDefaultView());
     var slug = params.get("animal");
     currentFilter = filter;
     currentView = view;
@@ -433,7 +476,8 @@
 
     if (slug) {
       var found = library.find(function (a) { return a.slug === slug; });
-      if (found) {
+      var inPool = found && (!lockedFilter || found.category === lockedFilter);
+      if (inPool) {
         showAnimal(found, { animate: !opts.initial });
         replaceURL(true);
       } else {
@@ -514,6 +558,9 @@
     function onViewClick(view) {
       return function (event) {
         if (isModifiedClick(event)) return;
+        var href = event.currentTarget.getAttribute("href") || "";
+        var path = href.split("?")[0];
+        if (path && path !== location.pathname) return;
         event.preventDefault();
         if (currentView === view) return;
         currentView = view;

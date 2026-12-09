@@ -172,6 +172,7 @@ a:hover { color: var(--sienna-deep); }
 
 .tool-h1 { order: 0; }
 .filter-block { order: 1; }
+.sibling-links { order: 1; }
 .tool-grid > .result-plate { order: 2; }
 .primary-slot { order: 3; }
 .keyboard-hint { order: 4; }
@@ -206,6 +207,24 @@ a:hover { color: var(--sienna-deep); }
   flex-wrap: wrap;
   gap: 6px;
 }
+
+.sibling-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin: 0 0 var(--s-5);
+  font-family: var(--font-ui);
+  font-size: var(--fs-14);
+  font-weight: 600;
+}
+
+.sibling-links a {
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.sibling-links a:hover { color: var(--sienna); }
 
 .chip {
   display: inline-flex;
@@ -889,6 +908,148 @@ body.page-legal { background-image: none; background-color: var(--paper); }
   text-transform: uppercase;
   color: var(--sienna);
 }
+
+/* ---------- Directory pages (wheel, categories, full list) ---------- */
+.explore-nav {
+  border-bottom: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--paper-raised) 70%, var(--paper));
+}
+
+.explore-nav .wrap {
+  display: flex;
+  gap: var(--s-2);
+  overflow-x: auto;
+  padding-block: var(--s-3);
+  scrollbar-width: thin;
+}
+
+.explore-nav a {
+  flex: 0 0 auto;
+  font-family: var(--font-ui);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+  text-decoration: none;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-sm);
+  background: var(--paper-raised);
+}
+
+.explore-nav a:hover { color: var(--sienna); border-color: var(--rule-strong); }
+
+.explore-nav a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper-raised);
+  border-color: var(--ink);
+}
+
+.catalog-heading {
+  padding-top: var(--s-6);
+}
+
+.catalog-intro.below {
+  border-top: 0;
+  padding-top: var(--s-4);
+}
+
+.catalog {
+  padding-block: var(--s-6) var(--s-8);
+}
+
+.catalog h2 {
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-size: clamp(1.65rem, 1.35rem + 1vw, var(--fs-32));
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 var(--s-4);
+}
+
+.catalog h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.catalog h2 a:hover { color: var(--sienna); }
+
+.catalog-grid {
+  display: grid;
+  gap: var(--s-4);
+}
+
+@media (min-width: 700px) {
+  .catalog-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1100px) {
+  .catalog-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+.catalog-card {
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  padding: var(--s-3);
+  min-width: 0;
+}
+
+.catalog-frame {
+  aspect-ratio: 4 / 3;
+  background: var(--paper-inset);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+.catalog-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.catalog-name {
+  margin: var(--s-3) 0 var(--s-2);
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-size: var(--fs-24);
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.catalog-cat {
+  margin: 0 0 var(--s-2);
+  font-family: var(--font-ui);
+  font-size: var(--fs-13);
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.catalog-cat a { color: var(--sienna); text-decoration: none; }
+.catalog-cat a:hover { text-decoration: underline; }
+
+.catalog-fact {
+  margin: 0 0 var(--s-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-16);
+  line-height: var(--lh-body);
+}
+
+.catalog-credit {
+  margin: 0;
+  font-size: var(--fs-12);
+  color: var(--ink-faint);
+}
+
+.catalog-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.page-catalog { padding-bottom: var(--s-4); }
 
 /* Implementation-only: make credit and licence names clearly clickable. */
 .result-credit a {
