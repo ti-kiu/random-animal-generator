@@ -22,6 +22,20 @@ ROUTES = {
     "/terms/": "terms.html",
     "/robots.txt": "robots.txt",
     "/sitemap.xml": "sitemap.xml",
+    "/wheel": "wheel/index.html",
+    "/wheel/": "wheel/index.html",
+    "/mammals": "mammals/index.html",
+    "/mammals/": "mammals/index.html",
+    "/birds": "birds/index.html",
+    "/birds/": "birds/index.html",
+    "/ocean": "ocean/index.html",
+    "/ocean/": "ocean/index.html",
+    "/reptiles": "reptiles/index.html",
+    "/reptiles/": "reptiles/index.html",
+    "/extinct": "extinct/index.html",
+    "/extinct/": "extinct/index.html",
+    "/animals": "animals/index.html",
+    "/animals/": "animals/index.html",
 }
 
 

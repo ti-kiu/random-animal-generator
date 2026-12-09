@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Animal Wheel — Random Animal Wheel</title>
+  <meta name="description" content="Spin an animal wheel that draws one animal from a library of 102 licensed pictures, each with an English name and one sourced fact.">
+  <link rel="canonical" href="https://randomanimalgenerator.one/wheel/">
+  <meta property="og:title" content="Animal Wheel — Random Animal Wheel">
+  <meta property="og:description" content="Spin an animal wheel that draws one animal from a library of 102 licensed pictures, each with an English name and one sourced fact.">
+  <meta property="og:image" content="https://randomanimalgenerator.one/assets/og/red-fox-alaska-smith.jpg">
+  <meta property="og:url" content="https://randomanimalgenerator.one/wheel/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Animal Wheel — Random Animal Wheel",
+  "url": "https://randomanimalgenerator.one/wheel/",
+  "description": "Spin an animal wheel that draws one animal from a library of 102 licensed pictures, each with an English name and one sourced fact.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Random Animal Generator",
+    "url": "https://randomanimalgenerator.one/"
+  }
+}
+  </script>
+</head>
+<body class="page-home view-wheel page-wheel" data-default-view="wheel" data-lock-path="true">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a class="brand" href="/" aria-label="Random Animal Generator home">
+        <img class="brand-mark" src="/assets/mark.svg" width="28" height="16" alt="">
+        <span class="brand-name">Random Animal Generator</span>
+      </a>
+      <div class="view-toggle">
+        <span class="view-label" id="view-label">View</span>
+        <div class="view-switch" role="radiogroup" aria-labelledby="view-label" aria-label="Switch between card view and wheel view">
+          <a class="view-opt" id="view-card" href="/" role="radio" aria-checked="false">Card</a>
+          <a class="view-opt" id="view-wheel" href="/wheel/" role="radio" aria-checked="true" aria-current="true">Wheel</a>
+        </div>
+        <p class="view-hint">This page opens on the animal wheel. Card returns home.</p>
+      </div>
+    </div>
+  </header>
+  <nav class="explore-nav" aria-label="Animal pages">
+    <div class="wrap">
+        <a href="/">Home</a>
+        <a href="/wheel/" aria-current="page">Animal wheel</a>
+        <a href="/mammals/">Mammals</a>
+        <a href="/birds/">Birds</a>
+        <a href="/ocean/">Ocean</a>
+        <a href="/reptiles/">Reptiles</a>
+        <a href="/extinct/">Extinct</a>
+        <a href="/animals/">All animals</a>
+    </div>
+  </nav>
+  <main id="content">
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Animal Wheel</h1>
+          <div class="tool-controls">
+            <div class="filter-block">
+              <span class="filter-label" id="filter-label">Filter</span>
+              <div class="chips" role="radiogroup" aria-labelledby="filter-label">
+                <a class="chip is-selected" data-filter="all" href="/" role="radio" aria-checked="true" aria-current="true">All</a>
+                <a class="chip" data-filter="mammals" href="/mammals/" role="radio" aria-checked="false">Mammals</a>
+                <a class="chip" data-filter="birds" href="/birds/" role="radio" aria-checked="false">Birds</a>
+                <a class="chip" data-filter="ocean" href="/ocean/" role="radio" aria-checked="false">Ocean</a>
+                <a class="chip" data-filter="reptiles" href="/reptiles/" role="radio" aria-checked="false">Reptiles</a>
+                <a class="chip" data-filter="extinct" href="/extinct/" role="radio" aria-checked="false">Extinct</a>
+              </div>
+            </div>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate an animal</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="/assets/animals/red-fox-alaska-smith.webp" width="1200" height="868" alt="Red fox">
+              </div>
+            <p class="result-name" id="result-name">Red fox</p>
+            <p class="result-fact" id="result-fact">Among living carnivores, this fox occurs naturally across more of the Northern Hemisphere than any other species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_fox">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">Gregory &quot;Slobirdr&quot; Smith</a> / <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+    <section class="below">
+      <div class="wrap">
+        <div class="category-copy">
+          <p>This animal wheel opens in the round view. A spin draws one animal from this site's library and shows a licensed picture, an English name, and one short fact. The library holds 102 animals, the same set as the random animal list. With the filter on All, the wheel can land on any of them (<a href="https://randomanimalgenerator.one/data/animals.json">animal library</a>). Mammals, Birds, Ocean, Reptiles, and Extinct each limit the next draw to that group.</p>
+<p>The draw calls Math.random in the browser. Mozilla describes that function as returning a pseudo-random number greater than or equal to 0 and less than 1 (<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random">MDN, Math.random</a>). This page turns the number into an index in the current group. On a re-roll, the animal already showing is skipped when the group still has another animal. That rule is in the generator script (<a href="https://randomanimalgenerator.one/js/app.js">generator script</a>). There is no prize.</p>
+<p>Labels on the wheel are this library's labels. Mammals are the class Mammalia: hair, milk for the young, and skeletal traits that show especially in the skull (<a href="https://mammalsociety.org/about-mammals">American Society of Mammalogists</a>). Birds are the class Aves, vertebrates with feathers and a toothless beak (<a href="https://www.manoa.hawaii.edu/exploringourfluidearth/biological/amphibians-reptiles-and-birds/birds">University of Hawaiʻi, Exploring Our Fluid Earth</a>). The ocean group is a habitat shelf, not a taxon, from an ocean that covers 71 percent of Earth's surface (<a href="https://www.usgs.gov/science/science-explorer/ocean">U.S. Geological Survey</a>). Reptiles follow the living clades OpenStax names: crocodilians, the tuatara, squamates, and turtles (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>). Extinct, in ordinary language, means the last member of a species has died (<a href="https://en.wikipedia.org/wiki/Extinction">Wikipedia, Extinction</a>).</p>
+<p>The grid under the wheel lists every animal in the library, with the same picture and sourced fact as the homepage. Follow each fact's source before using it for teaching or publication.</p>
+        </div>
+      </div>
+    </section>
+    <section class="catalog wrap" aria-labelledby="wheel-grid">
+      <h2 id="wheel-grid">Animals on this wheel</h2>
+      <div class="catalog-grid">
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/red-fox-alaska-smith.webp" width="1200" height="868" alt="Red fox" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Red fox</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Among living carnivores, this fox occurs naturally across more of the Northern Hemisphere than any other species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_fox">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">Gregory &quot;Slobirdr&quot; Smith</a> / <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/lion.webp" width="1200" height="900" alt="Lion" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Lion</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Wild populations now live only in sub-Saharan Africa and in India. <a class="fact-source" href="https://en.wikipedia.org/wiki/Lion">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALion_waiting_in_Namibia.jpg">Kevin Pluck</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALion_waiting_in_Namibia.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/tiger.webp" width="1122" height="750" alt="Tiger" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Tiger</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Native to Asia, this large cat is marked by mostly vertical black stripes on orange fur that pales toward white in places. <a class="fact-source" href="https://en.wikipedia.org/wiki/Tiger">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APanthera_tigris_tigris.jpg">Hollingsworth, John and Karen, retouched by Zwoenitzer</a> / <a href="https://commons.wikimedia.org/wiki/File%3APanthera_tigris_tigris.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/leopard.webp" width="1200" height="1801" alt="Leopard" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Leopard</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Its coat is pale gold to yellowish, with dark spots arranged in rosettes. <a class="fact-source" href="https://en.wikipedia.org/wiki/Leopard">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACharging_Leopard-001.JPG">Rute Martins of Leoa&#x27;s Photography ( www.leoa.co.za )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACharging_Leopard-001.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/jaguar.webp" width="1200" height="980" alt="Jaguar" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Jaguar</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">It is the only living Panthera cat native to the Americas, and the largest cat on that continent. <a class="fact-source" href="https://en.wikipedia.org/wiki/Jaguar">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AJaguar_head_shot-edit2.jpg">Cburnett at English Wikipedia</a> / <a href="https://commons.wikimedia.org/wiki/File%3AJaguar_head_shot-edit2.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/cheetah.webp" width="1200" height="787" alt="Cheetah" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Cheetah</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This spotted cat hunts by chasing prey and is the fastest animal on land. <a class="fact-source" href="https://en.wikipedia.org/wiki/Cheetah">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACheetah_Kruger.jpg">Mukul2u</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACheetah_Kruger.jpg">CC BY 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/snow-leopard.webp" width="1200" height="1131" alt="Snow leopard" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Snow leopard</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Its pale, thick coat and long bushy tail are suited to cold mountain ranges in Asia. <a class="fact-source" href="https://en.wikipedia.org/wiki/Snow_leopard">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ASnow_leopard_portrait.jpg">Tambako The Jaguar</a> / <a href="https://commons.wikimedia.org/wiki/File%3ASnow_leopard_portrait.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/grey-wolf.webp" width="1200" height="1499" alt="Grey wolf" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Grey wolf</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Native to Eurasia and North America, it is the largest wild living member of the dog family. <a class="fact-source" href="https://en.wikipedia.org/wiki/Wolf">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AFront_view_of_a_resting_Canis_lupus_ssp.jpg">Gary Kramer</a> / <a href="https://commons.wikimedia.org/wiki/File%3AFront_view_of_a_resting_Canis_lupus_ssp.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/arctic-fox.webp" width="1138" height="761" alt="Arctic fox" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Arctic fox</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This small fox lives on the Arctic tundra and has a dense coat suited to extreme cold. <a class="fact-source" href="https://en.wikipedia.org/wiki/Arctic_fox">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AArctic_fox_%286565982351%29.jpg">U.S. Fish and Wildlife Service Headquarters</a> / <a href="https://commons.wikimedia.org/wiki/File%3AArctic_fox_%286565982351%29.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/polar-bear.webp" width="900" height="600" alt="Polar bear" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Polar bear</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This large bear of the Arctic can interbreed with the brown bear. <a class="fact-source" href="https://en.wikipedia.org/wiki/Polar_bear">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APolar_Bear_-_Alaska.jpg">Alan Wilson</a> / <a href="https://commons.wikimedia.org/wiki/File%3APolar_Bear_-_Alaska.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/brown-bear.webp" width="1200" height="904" alt="Brown bear" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Brown bear</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This large bear lives in Eurasia and North America, and among land carnivores only the polar bear regularly matches its size. <a class="fact-source" href="https://en.wikipedia.org/wiki/Brown_bear">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABrown_bear_%28Ursus_arctos_arctos%29_running.jpg">Malene Thyssen</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABrown_bear_%28Ursus_arctos_arctos%29_running.jpg">CC BY 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/giant-panda.webp" width="1200" height="800" alt="Giant panda" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Giant panda</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Endemic to China, this bear is recognized by a mostly white body with contrasting dark markings on the face and limbs. <a class="fact-source" href="https://en.wikipedia.org/wiki/Giant_panda">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGrosser_Panda.JPG">J. Patrick Fischer</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGrosser_Panda.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/red-panda.webp" width="1024" height="683" alt="Red panda" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Red panda</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A small mammal of Himalayan and southwestern Chinese forests, it has rusty fur, a pale face, and a ringed tail. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_panda">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ARed_Panda.JPG">User Bernard Landgraf on de.wikipedia.org</a> / <a href="https://commons.wikimedia.org/wiki/File%3ARed_Panda.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/koala.webp" width="1132" height="1113" alt="Koala" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Koala</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This tree-living, plant-eating marsupial is native to Australia and is the only living member of its family. <a class="fact-source" href="https://en.wikipedia.org/wiki/Koala">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AKoala_climbing_tree.jpg">Diliff</a> / <a href="https://commons.wikimedia.org/wiki/File%3AKoala_climbing_tree.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/red-kangaroo.webp" width="1200" height="900" alt="Red kangaroo" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Red kangaroo</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">It is the largest living marsupial and the largest land mammal native to Australia. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_kangaroo">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ARed_kangaroo.JPG">Papphase</a> / <a href="https://commons.wikimedia.org/wiki/File%3ARed_kangaroo.JPG">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/african-bush-elephant.webp" width="1200" height="800" alt="African bush elephant" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">African bush elephant</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This African savanna elephant is the largest living land animal. <a class="fact-source" href="https://en.wikipedia.org/wiki/African_bush_elephant">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAfrican_bush_elephant_%28Loxodonta_africana%29_drinking_Kruger.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAfrican_bush_elephant_%28Loxodonta_africana%29_drinking_Kruger.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/giraffe.webp" width="1200" height="800" alt="Giraffe" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Giraffe</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">These African hoofed mammals are the tallest land animals alive today. <a class="fact-source" href="https://en.wikipedia.org/wiki/Giraffe">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGiraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG">Luca Galuzzi ( Lucag )</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGiraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/hippopotamus.webp" width="1200" height="900" alt="Hippopotamus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Hippopotamus</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This bulky, partly aquatic mammal is native to sub-Saharan Africa. <a class="fact-source" href="https://en.wikipedia.org/wiki/Hippopotamus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AHippopotamus_%40_Barcelona_zoo.jpg">Pedroserafin</a> / <a href="https://commons.wikimedia.org/wiki/File%3AHippopotamus_%40_Barcelona_zoo.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/plains-zebra.webp" width="1200" height="800" alt="Plains zebra" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Plains zebra</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">It is the most widespread zebra, with a range that still covers much of southern and eastern Africa. <a class="fact-source" href="https://en.wikipedia.org/wiki/Plains_zebra">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APlains_Zebra_Baby_2019-07-26.jpg">Axel Tschentscher</a> / <a href="https://commons.wikimedia.org/wiki/File%3APlains_Zebra_Baby_2019-07-26.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/moose.webp" width="1200" height="1005" alt="Moose" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Moose</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This is the largest living species of deer, and the only living member of its genus. <a class="fact-source" href="https://en.wikipedia.org/wiki/Moose">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AMoose_in_Grand_Teton_National_Park_3_%288007698498%29.jpg">Tony Hisgett from Birmingham, UK</a> / <a href="https://commons.wikimedia.org/wiki/File%3AMoose_in_Grand_Teton_National_Park_3_%288007698498%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/white-tailed-deer.webp" width="1200" height="912" alt="White-tailed deer" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">White-tailed deer</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A medium-sized deer of the Americas, it occupies a broader mainland range than almost any other hoofed herbivore there. <a class="fact-source" href="https://en.wikipedia.org/wiki/White-tailed_deer">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWhite-tailed_deer.jpg">USDA photo by Scott Bauer</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWhite-tailed_deer.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/american-bison.webp" width="1200" height="783" alt="American bison" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">American bison</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This North American bison is one of only two bison species still living; the other is the European bison. <a class="fact-source" href="https://en.wikipedia.org/wiki/American_bison">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_bison_k5680-1.jpg">Jack Dykinga</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_bison_k5680-1.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/bactrian-camel.webp" width="1200" height="952" alt="Bactrian camel" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Bactrian camel</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Unlike the one-humped dromedary, this camel of inner Asia carries two humps on its back. <a class="fact-source" href="https://en.wikipedia.org/wiki/Bactrian_camel">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3A2011_Trampeltier_1528.JPG">J. Patrick Fischer</a> / <a href="https://commons.wikimedia.org/wiki/File%3A2011_Trampeltier_1528.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/llama.webp" width="1200" height="799" alt="Llama" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Llama</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A domesticated South American camelid, long used as a pack and meat animal by Andean cultures. <a class="fact-source" href="https://en.wikipedia.org/wiki/Llama">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALlama_on_Machu_Picchu.jpg">Alexandre Buisse ( Nattfodd )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALlama_on_Machu_Picchu.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/wild-boar.webp" width="1200" height="720" alt="Wild boar" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Wild boar</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This Eurasian and North African wild pig has been introduced far beyond its original range and is now among the most widely distributed mammals. <a class="fact-source" href="https://en.wikipedia.org/wiki/Wild_boar">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWild_Boar_Habbitat_2.jpg">Richard Bartz, Munich Makro Freak</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWild_Boar_Habbitat_2.jpg">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/european-hedgehog.webp" width="1200" height="798" alt="European hedgehog" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">European hedgehog</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This hedgehog is native to much of Europe, from Iberia and Italy north into Scandinavia and west into Ireland. <a class="fact-source" href="https://en.wikipedia.org/wiki/European_hedgehog">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWest_European_Hedgehog_%28Erinaceus_europaeus%291.jpg">Hrald</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWest_European_Hedgehog_%28Erinaceus_europaeus%291.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/red-squirrel.webp" width="1200" height="937" alt="Red squirrel" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Red squirrel</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A tree-living, mostly plant-eating rodent, it is found throughout much of Eurasia. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_squirrel">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ARed_squirrel_%2821808%29.jpg">Rhododendrites</a> / <a href="https://commons.wikimedia.org/wiki/File%3ARed_squirrel_%2821808%29.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/european-rabbit.webp" width="1200" height="1501" alt="European rabbit" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">European rabbit</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Originally found on the Iberian Peninsula and in nearby southwestern France, this rabbit now lives in many regions after human introductions. <a class="fact-source" href="https://en.wikipedia.org/wiki/European_rabbit">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AOryctolagus_cuniculus_Tasmania_2.jpg">JJ Harrison ( https://www.jjharrison.com.au/ )</a> / <a href="https://commons.wikimedia.org/wiki/File%3AOryctolagus_cuniculus_Tasmania_2.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/western-gorilla.webp" width="1200" height="1077" alt="Western gorilla" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Western gorilla</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This great ape lives in midwest Africa and is one of two living gorilla species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Western_gorilla">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWestern_Gorilla_%284238284133%29.jpg">Rennett Stowe from USA</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWestern_Gorilla_%284238284133%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/chimpanzee.webp" width="1001" height="1001" alt="Chimpanzee" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Chimpanzee</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">Along with the bonobo, this great ape of equatorial African woodlands and grasslands is among the closest living relatives of humans. <a class="fact-source" href="https://en.wikipedia.org/wiki/Chimpanzee">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AChimpanzee-Head.jpg">Thomas Lersch</a> / <a href="https://commons.wikimedia.org/wiki/File%3AChimpanzee-Head.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/bornean-orangutan.webp" width="1200" height="1734" alt="Bornean orangutan" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Bornean orangutan</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A long-armed great ape that is endemic to the island of Borneo. <a class="fact-source" href="https://en.wikipedia.org/wiki/Bornean_orangutan">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AOrang_Utan%2C_Semenggok_Forest_Reserve%2C_Sarawak%2C_Borneo%2C_Malaysia.JPG">Eleifert</a> / <a href="https://commons.wikimedia.org/wiki/File%3AOrang_Utan%2C_Semenggok_Forest_Reserve%2C_Sarawak%2C_Borneo%2C_Malaysia.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/meerkat.webp" width="1200" height="989" alt="Meerkat" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Meerkat</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A small mongoose of southern Africa that lives in cooperative groups in open country. <a class="fact-source" href="https://en.wikipedia.org/wiki/Meerkat">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AMeerkat_%28Suricata_suricatta%29_Tswalu.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AMeerkat_%28Suricata_suricatta%29_Tswalu.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/platypus.webp" width="680" height="453" alt="Platypus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Platypus</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A semi-aquatic, egg-laying mammal native to eastern Australia, it has a duck-like bill and a flattened tail. <a class="fact-source" href="https://en.wikipedia.org/wiki/Platypus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APlatypus.jpg">Stefan Kraft</a> / <a href="https://commons.wikimedia.org/wiki/File%3APlatypus.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/brown-throated-sloth.webp" width="600" height="402" alt="Brown-throated sloth" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Brown-throated sloth</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A three-toed sloth of the forests of Central and South America. <a class="fact-source" href="https://en.wikipedia.org/wiki/Brown-throated_sloth">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APregui%C3%A7a-comum_%28Bradypus_variegatus%29_-_Brown-throated_sloth.jpg">Instituto Últimos Refúgios</a> / <a href="https://commons.wikimedia.org/wiki/File%3APregui%C3%A7a-comum_%28Bradypus_variegatus%29_-_Brown-throated_sloth.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/nine-banded-armadillo.webp" width="1200" height="724" alt="Nine-banded armadillo" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Nine-banded armadillo</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">This armadillo of the Americas has a bony shell made of nine movable bands. <a class="fact-source" href="https://en.wikipedia.org/wiki/Nine-banded_armadillo">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ANine-banded_Armadillo.jpg">http://www.birdphotos.com</a> / <a href="https://commons.wikimedia.org/wiki/File%3ANine-banded_Armadillo.jpg">CC BY 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/north-american-river-otter.webp" width="1200" height="1799" alt="North American river otter" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">North American river otter</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A semi-aquatic member of the weasel family, it lives along rivers and wetlands across much of North America. <a class="fact-source" href="https://en.wikipedia.org/wiki/North_American_river_otter">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ANorth_American_River_Otter_%282014%29_by_Abby_Wood._Original_from_Smithsonian%27s_National_Zoo._Digitally_enhanced_by_rawpixel._%2851128403526%29.jpg">Rawpixel Ltd</a> / <a href="https://commons.wikimedia.org/wiki/File%3ANorth_American_River_Otter_%282014%29_by_Abby_Wood._Original_from_Smithsonian%27s_National_Zoo._Digitally_enhanced_by_rawpixel._%2851128403526%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/north-american-beaver.webp" width="714" height="715" alt="North American beaver" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">North American beaver</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">One of two living beaver species, this rodent occurs naturally in North America and has been introduced to parts of South America and Europe. <a class="fact-source" href="https://en.wikipedia.org/wiki/North_American_beaver">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Beaver.jpg">Steve from Washington, DC, USA</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Beaver.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/raccoon.webp" width="1200" height="1013" alt="Raccoon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Raccoon</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">A medium-sized mammal of North America, recognizable by a black face mask and a ringed tail. <a class="fact-source" href="https://en.wikipedia.org/wiki/Raccoon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ARaccoon_%28Procyon_lotor%29_2.jpg">Darkone</a> / <a href="https://commons.wikimedia.org/wiki/File%3ARaccoon_%28Procyon_lotor%29_2.jpg">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/capybara.webp" width="1200" height="800" alt="Capybara" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Capybara</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">The largest living rodent, it is a semi-aquatic mammal native to South America. <a class="fact-source" href="https://en.wikipedia.org/wiki/Capybara">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACattle_tyrant_%28Machetornis_rixosa%29_on_Capybara.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACattle_tyrant_%28Machetornis_rixosa%29_on_Capybara.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/lynx.webp" width="1200" height="799" alt="Eurasian lynx" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Eurasian lynx</h3>
+      <p class="catalog-cat"><a href="/mammals/">Mammals</a></p>
+      <p class="catalog-fact">The Eurasian lynx is a medium-sized wild cat of the forests of Europe and Asia. <a class="fact-source" href="https://en.wikipedia.org/wiki/Eurasian_lynx">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AEurasian_lynx_%2813869641574%29.jpg">Steve Slater</a> / <a href="https://commons.wikimedia.org/wiki/File%3AEurasian_lynx_%2813869641574%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/bald-eagle.webp" width="1200" height="1805" alt="Bald eagle" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Bald eagle</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A sea eagle of North America; adults have a white head and tail, and it is the national bird of the United States. <a class="fact-source" href="https://en.wikipedia.org/wiki/Bald_eagle">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABald_Eagle_-_%22Helga%22_-_Haliaeetus_leucocephalus2.jpg">Paul Friel</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABald_Eagle_-_%22Helga%22_-_Haliaeetus_leucocephalus2.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/peregrine-falcon.webp" width="1200" height="1200" alt="Peregrine falcon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Peregrine falcon</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">This crow-sized falcon is known for its speed, and it is among the most widely distributed birds of prey. <a class="fact-source" href="https://en.wikipedia.org/wiki/Peregrine_falcon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APeregrine_Falcon_La_Ca%C3%B1ada.jpg">Juan Lacruz</a> / <a href="https://commons.wikimedia.org/wiki/File%3APeregrine_Falcon_La_Ca%C3%B1ada.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/barn-owl.webp" width="1200" height="1186" alt="Barn owl" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Barn owl</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">One of the most widely distributed owls, it is often recognized by a pale, heart-shaped face. <a class="fact-source" href="https://en.wikipedia.org/wiki/Barn_owl">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABarn_Owl%2C_Arizona.jpg">P. Hughes</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABarn_Owl%2C_Arizona.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/american-flamingo.webp" width="1024" height="768" alt="American flamingo" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">American flamingo</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">This is the only flamingo whose natural range includes North America, occurring in the Caribbean, northern South America, and Yucatán. <a class="fact-source" href="https://en.wikipedia.org/wiki/American_flamingo">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Flamingo_SMTC.jpg">SandyCole ( mailto:sandyc@dicksandy.org )</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Flamingo_SMTC.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/indian-peafowl.webp" width="1200" height="1313" alt="Indian peafowl" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Indian peafowl</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">Native to the Indian subcontinent, the male is known for a long, iridescent train fanned in display. <a class="fact-source" href="https://en.wikipedia.org/wiki/Indian_peafowl">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AFeather_of_male_Pavo_cristatus_%28Indian_peafowl%29.jpg">MichaelMaggs</a> / <a href="https://commons.wikimedia.org/wiki/File%3AFeather_of_male_Pavo_cristatus_%28Indian_peafowl%29.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/hyacinth-macaw.webp" width="1200" height="1342" alt="Hyacinth macaw" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Hyacinth macaw</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">This macaw of central and eastern South America is the largest parrot that can fly. <a class="fact-source" href="https://en.wikipedia.org/wiki/Hyacinth_macaw">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AHyacinth_macaw_%28Anodorhynchus_hyacinthinus%29_head.JPG">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AHyacinth_macaw_%28Anodorhynchus_hyacinthinus%29_head.JPG">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/toco-toucan.webp" width="1200" height="1680" alt="Toco toucan" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Toco toucan</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">It is the largest toucan, with a black body, a white throat, and a huge yellow-orange bill. <a class="fact-source" href="https://en.wikipedia.org/wiki/Toco_toucan">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ARamphastos_toco_-Birdworld%2C_Farnham%2C_Surrey%2C_England-8a.jpg">Chris Parfitt from East Grinstead, West Sussex, England</a> / <a href="https://commons.wikimedia.org/wiki/File%3ARamphastos_toco_-Birdworld%2C_Farnham%2C_Surrey%2C_England-8a.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/emperor-penguin.webp" width="1200" height="787" alt="Emperor penguin" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Emperor penguin</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">The tallest and heaviest living penguin, it is endemic to Antarctica. <a class="fact-source" href="https://en.wikipedia.org/wiki/Emperor_penguin">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AEmperor_penguin_and_icebreaker.jpg">Brocken Inaglory Original uploader was Brocken Inaglory</a> / <a href="https://commons.wikimedia.org/wiki/File%3AEmperor_penguin_and_icebreaker.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/atlantic-puffin.webp" width="1200" height="858" alt="Atlantic puffin" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Atlantic puffin</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">This auk is the only puffin that breeds around the Atlantic Ocean. <a class="fact-source" href="https://en.wikipedia.org/wiki/Atlantic_puffin">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAtlantic_Puffin_Fratercula_arctica.jpg">Andreas Trepte</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAtlantic_Puffin_Fratercula_arctica.jpg">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/mute-swan.webp" width="1200" height="798" alt="Mute swan" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Mute swan</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">This large, all-white swan is originally from Europe and parts of Asia, and large introduced populations now live in North America. <a class="fact-source" href="https://en.wikipedia.org/wiki/Mute_swan">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AMute_swan_%28Cygnus_olor%29_looking_for_food_in_waves%2C_Windermere%2C_England.jpg">Michal Klajban</a> / <a href="https://commons.wikimedia.org/wiki/File%3AMute_swan_%28Cygnus_olor%29_looking_for_food_in_waves%2C_Windermere%2C_England.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/mallard.webp" width="1200" height="871" alt="Mallard" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Mallard</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A widespread dabbling duck; the breeding male is known for a glossy green head. <a class="fact-source" href="https://en.wikipedia.org/wiki/Mallard">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AFemale_Mallard_Duck_Rest_3.jpg">Acarpentier</a> / <a href="https://commons.wikimedia.org/wiki/File%3AFemale_Mallard_Duck_Rest_3.jpg">CC BY 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/common-raven.webp" width="1200" height="800" alt="Common raven" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Common raven</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A large all-black member of the crow family, with a wide natural range across the Northern Hemisphere. <a class="fact-source" href="https://en.wikipedia.org/wiki/Common_raven">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACommon_Raven_Nationalpark_Bayerischer_Wald_01.jpg">Aconcagua ( talk )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACommon_Raven_Nationalpark_Bayerischer_Wald_01.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/ruby-throated-hummingbird.webp" width="1200" height="802" alt="Ruby-throated hummingbird" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Ruby-throated hummingbird</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A small hummingbird of the Americas; adult males have a ruby-red throat patch. <a class="fact-source" href="https://en.wikipedia.org/wiki/Ruby-throated_hummingbird">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AJuvenile_Male_Ruby-throated_Hummingbird.jpg">Pslawinski</a> / <a href="https://commons.wikimedia.org/wiki/File%3AJuvenile_Male_Ruby-throated_Hummingbird.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/common-ostrich.webp" width="1200" height="530" alt="Common ostrich" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Common ostrich</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A flightless bird of Africa, it is the largest and heaviest living bird. <a class="fact-source" href="https://en.wikipedia.org/wiki/Common_ostrich">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACommon_ostrich_%28Struthio_camelus_australis%29_male_running_composite.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACommon_ostrich_%28Struthio_camelus_australis%29_male_running_composite.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/wandering-albatross.webp" width="1200" height="733" alt="Wandering albatross" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Wandering albatross</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">One of the largest flying birds, it has an exceptionally long wingspan and lives over the Southern Ocean. <a class="fact-source" href="https://en.wikipedia.org/wiki/Snowy_albatross">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ADiomedea_exulans_in_flight_-_SE_Tasmania.jpg">JJ Harrison ( https://tiny.jjharrison.com.au/t/fCEqOJC1cJUcoIOa )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ADiomedea_exulans_in_flight_-_SE_Tasmania.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/brown-pelican.webp" width="1200" height="900" alt="Brown pelican" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Brown pelican</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A large pelican of the Americas that catches fish by diving into the water. <a class="fact-source" href="https://en.wikipedia.org/wiki/Brown_pelican">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABrown-Pelican-Ponce-Inlet-FL.jpg">Uploaded by Mrmiscellanious</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABrown-Pelican-Ponce-Inlet-FL.jpg">CC BY 1.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/common-kingfisher.webp" width="1200" height="1200" alt="Common kingfisher" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Common kingfisher</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A small, brightly colored kingfisher of Eurasia and North Africa, often seen along rivers and streams. <a class="fact-source" href="https://en.wikipedia.org/wiki/Common_kingfisher">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACommon_Kingfisher_Alcedo_atthis.jpg">Andreas Trepte</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACommon_Kingfisher_Alcedo_atthis.jpg">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/sandhill-crane.webp" width="1200" height="800" alt="Sandhill crane" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Sandhill crane</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A tall grey crane of North America, known for long migrations and a rattling call. <a class="fact-source" href="https://en.wikipedia.org/wiki/Sandhill_crane">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ASandhill_crane_in_flight_over_Llano_Seco.jpg">Frank Schulenburg</a> / <a href="https://commons.wikimedia.org/wiki/File%3ASandhill_crane_in_flight_over_Llano_Seco.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/great-horned-owl.webp" width="1200" height="1500" alt="Great horned owl" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Great horned owl</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A large owl of the Americas, recognizable by prominent ear tufts and a deep hoot. <a class="fact-source" href="https://en.wikipedia.org/wiki/Great_horned_owl">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABubo_virginianus_06.jpg">Greg Hume</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABubo_virginianus_06.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/north-island-brown-kiwi.webp" width="1200" height="1800" alt="North Island brown kiwi" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">North Island brown kiwi</h3>
+      <p class="catalog-cat"><a href="/birds/">Birds</a></p>
+      <p class="catalog-fact">A flightless, nocturnal bird endemic to New Zealand&#x27;s North Island. <a class="fact-source" href="https://en.wikipedia.org/wiki/North_Island_brown_kiwi">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ANorth_island_brown_kiwi.jpg">User:Gowened</a> / <a href="https://commons.wikimedia.org/wiki/File%3ANorth_island_brown_kiwi.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/blue-whale.webp" width="1200" height="800" alt="Blue whale" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Blue whale</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">The largest animal known to have lived, this baleen whale feeds mainly on krill. <a class="fact-source" href="https://en.wikipedia.org/wiki/Blue_whale">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABeaty_Blue_Whale_1.jpg">Xicotencatl</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABeaty_Blue_Whale_1.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/humpback-whale.webp" width="1200" height="600" alt="Humpback whale" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Humpback whale</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A baleen whale with very long pectoral fins, known for acrobatic leaps and complex songs. <a class="fact-source" href="https://en.wikipedia.org/wiki/Humpback_whale">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AHumpback_whale_%28Megaptera_novaeangliae%29_Eyjafjordur_diving_11_of_27.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AHumpback_whale_%28Megaptera_novaeangliae%29_Eyjafjordur_diving_11_of_27.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/killer-whale.webp" width="1200" height="798" alt="Killer whale" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Killer whale</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">The largest member of the dolphin family, it is a widespread marine predator that lives in social groups called pods. <a class="fact-source" href="https://en.wikipedia.org/wiki/Orca">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AKillerwhales_jumping.jpg">Robert Pittman</a> / <a href="https://commons.wikimedia.org/wiki/File%3AKillerwhales_jumping.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/common-bottlenose-dolphin.webp" width="1176" height="1179" alt="Common bottlenose dolphin" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Common bottlenose dolphin</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A familiar grey dolphin with a short beak, found in warm and temperate seas worldwide. <a class="fact-source" href="https://en.wikipedia.org/wiki/Common_bottlenose_dolphin">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AThe_Soviet_Union_1991_CPA_6283_stamp_%28Fauna_of_the_Black_Sea._Common_bottlenose_dolphin_%28Tursiops_truncatus%29_600dpi.jpg">Scanned and processed by A. Sdobnikov</a> / <a href="https://commons.wikimedia.org/wiki/File%3AThe_Soviet_Union_1991_CPA_6283_stamp_%28Fauna_of_the_Black_Sea._Common_bottlenose_dolphin_%28Tursiops_truncatus%29_600dpi.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/harbor-seal.webp" width="1200" height="675" alt="Harbor seal" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Harbor seal</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A true seal of coastal waters in the North Atlantic and North Pacific. <a class="fact-source" href="https://en.wikipedia.org/wiki/Harbor_seal">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AHarbor_seal_%28Phoca_vitulina%29_at_Magdalen_fjord%2C_Svalbard_%281%29.jpg">AWeith</a> / <a href="https://commons.wikimedia.org/wiki/File%3AHarbor_seal_%28Phoca_vitulina%29_at_Magdalen_fjord%2C_Svalbard_%281%29.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/sea-otter.webp" width="1200" height="800" alt="Sea otter" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Sea otter</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A marine otter of the North Pacific, it often uses rocks and other objects to open shellfish. <a class="fact-source" href="https://en.wikipedia.org/wiki/Sea_otter">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ASea-otter-morro-bay_13.jpg">Mike Baird from Morro Bay, USA ( bairdphotos.com )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ASea-otter-morro-bay_13.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/walrus.webp" width="1200" height="800" alt="Walrus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Walrus</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A large Arctic pinniped, adults are recognizable by prominent tusks and whiskers. <a class="fact-source" href="https://en.wikipedia.org/wiki/Walrus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWalrus_-_Kamogawa_Seaworld_-_1.jpg">User:Megapixie</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWalrus_-_Kamogawa_Seaworld_-_1.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/great-white-shark.webp" width="1200" height="835" alt="Great white shark" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Great white shark</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A large predatory shark with a stout body, a conical snout, and prominent triangular teeth. <a class="fact-source" href="https://en.wikipedia.org/wiki/Great_white_shark">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWhite_shark.jpg">Pterantula (Terry Goss) at en.wikipedia</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWhite_shark.jpg">CC BY 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/reef-manta-ray.webp" width="1200" height="900" alt="Reef manta ray" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Reef manta ray</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">This is one of the largest rays, surpassed only by two other generally recognized manta species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Reef_manta_ray">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AElphinstone_Reef_Manta_Ray.JPG">Johnmartindavies</a> / <a href="https://commons.wikimedia.org/wiki/File%3AElphinstone_Reef_Manta_Ray.JPG">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/common-octopus.webp" width="1200" height="800" alt="Common octopus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Common octopus</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">One of the most studied and intelligent octopuses, it lives in the eastern and western Atlantic, including the Mediterranean. <a class="fact-source" href="https://en.wikipedia.org/wiki/Common_octopus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACommon_octopus_Octopus_vulgaris_%284681010396%29.jpg">Paul Asman and Jill Lenoble</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACommon_octopus_Octopus_vulgaris_%284681010396%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/lined-seahorse.webp" width="1200" height="1618" alt="Lined seahorse" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Lined seahorse</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A seahorse of the western Atlantic, found from Cape Cod south to the Caribbean, Mexico, and Venezuela. <a class="fact-source" href="https://en.wikipedia.org/wiki/Lined_seahorse">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALined_Seahorse_front.jpg">Cburnett</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALined_Seahorse_front.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/ocellaris-clownfish.webp" width="1200" height="1599" alt="Ocellaris clownfish" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Ocellaris clownfish</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A small orange reef fish with white bars, often living among sea anemones in the Indian and western Pacific oceans. <a class="fact-source" href="https://en.wikipedia.org/wiki/Ocellaris_clownfish">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAmphiprion_ocellaris_%28_Clownfish%29.jpg">Nhobgood Nick Hobgood</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAmphiprion_ocellaris_%28_Clownfish%29.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/narwhal.webp" width="1200" height="1600" alt="Narwhal" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Narwhal</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">An Arctic whale; the male typically grows a long, spiral tusk from one tooth. <a class="fact-source" href="https://en.wikipedia.org/wiki/Narwhal">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ANarwhal_satellite.jpg">Kristin Laidre</a> / <a href="https://commons.wikimedia.org/wiki/File%3ANarwhal_satellite.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/west-indian-manatee.webp" width="1200" height="900" alt="West Indian manatee" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">West Indian manatee</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A large aquatic mammal of warm Caribbean coasts, its range stretches from Brazil&#x27;s north coast up to the eastern United States. <a class="fact-source" href="https://en.wikipedia.org/wiki/West_Indian_manatee">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWest_Indian_Manatee_Skull.jpg">JimJones1971</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWest_Indian_Manatee_Skull.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/scalloped-hammerhead.webp" width="1200" height="900" alt="Scalloped hammerhead" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Scalloped hammerhead</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A hammerhead shark named for the curved, scalloped front edge of its wide head. <a class="fact-source" href="https://en.wikipedia.org/wiki/Scalloped_hammerhead">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AScalloped_hammerhead_cocos.jpg">Barry Peters`</a> / <a href="https://commons.wikimedia.org/wiki/File%3AScalloped_hammerhead_cocos.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/green-sea-turtle.webp" width="1200" height="900" alt="Green sea turtle" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Green sea turtle</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">Its common name refers to green fat beneath the shell, not to the color of the carapace. <a class="fact-source" href="https://en.wikipedia.org/wiki/Green_sea_turtle">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGreen_turtle_swimming_over_coral_reefs_in_Kona.jpg">Brocken Inaglory</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGreen_turtle_swimming_over_coral_reefs_in_Kona.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/leafy-seadragon.webp" width="1200" height="619" alt="Leafy seadragon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Leafy seadragon</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A fish of southern Australian waters, camouflaged by leaf-like appendages along the body. <a class="fact-source" href="https://en.wikipedia.org/wiki/Leafy_seadragon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALeafy_Seadragon_Phycodurus_eques_2500px-WBalanced.jpg">Leafy_Seadragon_Phycodurus_eques_2500px.jpg : Photo by and (C)2007 Derek Ramsey ( Ram-Man ) derivative work: IdLoveOne ( talk )</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALeafy_Seadragon_Phycodurus_eques_2500px-WBalanced.jpg">CC BY-SA 2.5</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/beluga-whale.webp" width="1200" height="900" alt="Beluga whale" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Beluga whale</h3>
+      <p class="catalog-cat"><a href="/ocean/">Ocean</a></p>
+      <p class="catalog-fact">A white Arctic whale with a distinctive rounded forehead, often called the white whale. <a class="fact-source" href="https://en.wikipedia.org/wiki/Beluga_whale">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABeluga_Whale%2C_Vancouver_Aquarium_%28319847093%29.jpg">Antony Stanley from Gloucester, UK</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABeluga_Whale%2C_Vancouver_Aquarium_%28319847093%29.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/green-iguana.webp" width="1200" height="800" alt="Green iguana" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Green iguana</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A large, mostly plant-eating, tree-living lizard, native from southern Brazil and Paraguay north to Mexico. <a class="fact-source" href="https://en.wikipedia.org/wiki/Green_iguana">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGreen_iguana_%28Iguana_iguana%29_juvenile_head.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGreen_iguana_%28Iguana_iguana%29_juvenile_head.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/komodo-dragon.webp" width="1200" height="947" alt="Komodo dragon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Komodo dragon</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">The largest living lizard, it is a monitor endemic to a few Indonesian islands. <a class="fact-source" href="https://en.wikipedia.org/wiki/Komodo_dragon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AKomodo_dragon_%28Varanus_komodoensis%29.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AKomodo_dragon_%28Varanus_komodoensis%29.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/american-alligator.webp" width="1200" height="1600" alt="American alligator" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">American alligator</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A large crocodilian native to wetlands of the southeastern United States. <a class="fact-source" href="https://en.wikipedia.org/wiki/American_alligator">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Alligator.jpg">User:Postdlf</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAmerican_Alligator.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/nile-crocodile.webp" width="1200" height="800" alt="Nile crocodile" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Nile crocodile</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A large crocodile of freshwater habitats across much of sub-Saharan Africa. <a class="fact-source" href="https://en.wikipedia.org/wiki/Nile_crocodile">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ANile_crocodile_head.jpg">Leigh Bedford</a> / <a href="https://commons.wikimedia.org/wiki/File%3ANile_crocodile_head.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/king-cobra.webp" width="1200" height="675" alt="King cobra" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">King cobra</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">Endemic to Asia, this snake is the world&#x27;s longest venomous species, ranging from the Indian subcontinent through Southeast Asia to southern China. <a class="fact-source" href="https://en.wikipedia.org/wiki/King_cobra">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3A1965_Cooper_Monaco_King_Cobra_Donington_Park_2023_01.jpg">Julian Herzog ( Website )</a> / <a href="https://commons.wikimedia.org/wiki/File%3A1965_Cooper_Monaco_King_Cobra_Donington_Park_2023_01.jpg">CC BY 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/green-anaconda.webp" width="800" height="633" alt="Green anaconda" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Green anaconda</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">Among the longest and heaviest living snakes, this non-venomous constrictor inhabits northern South America. <a class="fact-source" href="https://en.wikipedia.org/wiki/Green_anaconda">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGreen_Anaconda_001.jpg">Ltshears</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGreen_Anaconda_001.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/veiled-chameleon.webp" width="1200" height="677" alt="Veiled chameleon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Veiled chameleon</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">Native to Yemen and Saudi Arabia, this chameleon grows a distinctive casque on the head as it matures. <a class="fact-source" href="https://en.wikipedia.org/wiki/Veiled_chameleon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AVeiled_chameleon%2C_Boston_%28cropped%29.jpg">Steven G. Johnson</a> / <a href="https://commons.wikimedia.org/wiki/File%3AVeiled_chameleon%2C_Boston_%28cropped%29.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/gila-monster.webp" width="1200" height="1004" alt="Gila monster" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Gila monster</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A venomous lizard of the southwestern United States and northwestern Mexico, with a beaded, patterned body. <a class="fact-source" href="https://en.wikipedia.org/wiki/Gila_monster">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AFred_Graham_in_The_Giant_Gila_Monster.jpg">film screenshot</a> / <a href="https://commons.wikimedia.org/wiki/File%3AFred_Graham_in_The_Giant_Gila_Monster.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/leatherback-sea-turtle.webp" width="1200" height="823" alt="Leatherback sea turtle" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Leatherback sea turtle</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">The largest living turtle, it has a flexible, leathery carapace rather than a hard shell. <a class="fact-source" href="https://en.wikipedia.org/wiki/Leatherback_sea_turtle">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALeatherback_Sea_Turtle_%28Dermochelys_coriacea%29_%2824622605130%29.jpg">Bernard DUPONT from FRANCE</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALeatherback_Sea_Turtle_%28Dermochelys_coriacea%29_%2824622605130%29.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/central-bearded-dragon.webp" width="1200" height="675" alt="Central bearded dragon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Central bearded dragon</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A lizard native to arid inland Australia, named for a spiny throat pouch that it can expand. <a class="fact-source" href="https://en.wikipedia.org/wiki/Central_bearded_dragon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACentral_Bearded_Dragon_2_%2823084981452%29.jpg">Will Brown</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACentral_Bearded_Dragon_2_%2823084981452%29.jpg">CC BY 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/reticulated-python.webp" width="1200" height="750" alt="Reticulated python" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Reticulated python</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A very long constrictor of Southeast Asia, marked with a complex net-like pattern. <a class="fact-source" href="https://en.wikipedia.org/wiki/Reticulated_python">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AAlbino_Lavendar_Reticulated_Python.jpg">Andy</a> / <a href="https://commons.wikimedia.org/wiki/File%3AAlbino_Lavendar_Reticulated_Python.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/tuatara.webp" width="1200" height="849" alt="Tuatara" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Tuatara</h3>
+      <p class="catalog-cat"><a href="/reptiles/">Reptiles</a></p>
+      <p class="catalog-fact">A reptile endemic to New Zealand, it is the only living member of an ancient order otherwise known from fossils. <a class="fact-source" href="https://en.wikipedia.org/wiki/Tuatara">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ASphenodon_punctatus_%281%29.jpg">TimVickers</a> / <a href="https://commons.wikimedia.org/wiki/File%3ASphenodon_punctatus_%281%29.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/woolly-mammoth.webp" width="1200" height="838" alt="Woolly mammoth" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Woolly mammoth</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived from the Middle Pleistocene into the Holocene; its closest living relative is the Asian elephant. <a class="fact-source" href="https://en.wikipedia.org/wiki/Woolly_mammoth">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWoolly_Mammoth-RBC.jpg">WolfmanSF</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWoolly_Mammoth-RBC.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/smilodon.webp" width="1200" height="797" alt="Smilodon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Smilodon</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Best known of the sabre-toothed cats, it ranged across the Americas in Pleistocene and early Holocene times. <a class="fact-source" href="https://en.wikipedia.org/wiki/Smilodon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ACr%C3%A2ne_de_smilodon_expos%C3%A9_au_Museu_de_Zoologia_da_Universidade_de_S%C3%A3o_Paulo%2C_Brazil.jpg">Wilfredor</a> / <a href="https://commons.wikimedia.org/wiki/File%3ACr%C3%A2ne_de_smilodon_expos%C3%A9_au_Museu_de_Zoologia_da_Universidade_de_S%C3%A3o_Paulo%2C_Brazil.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/dodo.webp" width="1200" height="1283" alt="Dodo" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Dodo</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Flightless bird endemic to Mauritius, extinct by the late 17th century. <a class="fact-source" href="https://en.wikipedia.org/wiki/Dodo">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ADronte_dodo_Raphus_cucullatus.jpg">Jebulon</a> / <a href="https://commons.wikimedia.org/wiki/File%3ADronte_dodo_Raphus_cucullatus.jpg">CC0 1.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/tyrannosaurus.webp" width="1200" height="777" alt="Tyrannosaurus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Tyrannosaurus</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in western North America during the late Cretaceous, and is among the largest known theropod dinosaurs. <a class="fact-source" href="https://en.wikipedia.org/wiki/Tyrannosaurus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3APalais_de_la_Decouverte_Tyrannosaurus_rex_p1050042.jpg">Copyright © 2005 David Monniaux</a> / <a href="https://commons.wikimedia.org/wiki/File%3APalais_de_la_Decouverte_Tyrannosaurus_rex_p1050042.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/triceratops.webp" width="1200" height="679" alt="Triceratops" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Triceratops</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in western North America in the late Cretaceous, and is known for three facial horns and a large bony frill. <a class="fact-source" href="https://en.wikipedia.org/wiki/Triceratops">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ATriceratops%2C_Expo_Dinosaurios_2023_-_A740994.jpg">Rjcastillo</a> / <a href="https://commons.wikimedia.org/wiki/File%3ATriceratops%2C_Expo_Dinosaurios_2023_-_A740994.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/stegosaurus.webp" width="1200" height="800" alt="Stegosaurus" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Stegosaurus</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in the late Jurassic and is recognized by a row of upright plates along the back and spikes on the tail. <a class="fact-source" href="https://en.wikipedia.org/wiki/Stegosaurus">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AStegosaurus_Ridge%2C_Ivvavik_National_Park%2C_YT.jpg">Daniel Case</a> / <a href="https://commons.wikimedia.org/wiki/File%3AStegosaurus_Ridge%2C_Ivvavik_National_Park%2C_YT.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/archaeopteryx.webp" width="1200" height="1595" alt="Archaeopteryx" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Archaeopteryx</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in the Late Jurassic in what is now southern Germany, and is a small bird-like dinosaur once widely treated as the oldest known bird. <a class="fact-source" href="https://en.wikipedia.org/wiki/Archaeopteryx">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AArchaeopteryx_lithographica_paris.JPG">LadyofHats</a> / <a href="https://commons.wikimedia.org/wiki/File%3AArchaeopteryx_lithographica_paris.JPG">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/irish-elk.webp" width="1200" height="900" alt="Irish elk" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Irish elk</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived across northern Eurasia during the Pleistocene, and is the largest deer known to have existed. <a class="fact-source" href="https://en.wikipedia.org/wiki/Irish_elk">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ALeeds_City_Museum%2C_Irish_Elk_%288%29.JPG">Storye book</a> / <a href="https://commons.wikimedia.org/wiki/File%3ALeeds_City_Museum%2C_Irish_Elk_%288%29.JPG">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/quagga.webp" width="1200" height="800" alt="Quagga" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Quagga</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in South Africa as a subspecies of the plains zebra, and disappeared after intensive hunting in the 1800s. <a class="fact-source" href="https://en.wikipedia.org/wiki/Quagga">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AEquus_quagga_%28Namutoni%2C_2012%29.jpg">Yathin S Krishnappa</a> / <a href="https://commons.wikimedia.org/wiki/File%3AEquus_quagga_%28Namutoni%2C_2012%29.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/thylacine.webp" width="1200" height="859" alt="Thylacine" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Thylacine</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in Australia, Tasmania, and New Guinea; this carnivorous marsupial is also called the Tasmanian tiger. <a class="fact-source" href="https://en.wikipedia.org/wiki/Thylacine">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AThylacinus.jpg">Baker; E.J. Keller.</a> / <a href="https://commons.wikimedia.org/wiki/File%3AThylacinus.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/passenger-pigeon.webp" width="1200" height="1669" alt="Passenger pigeon" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Passenger pigeon</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in North America, where this now-extinct pigeon was once known for mass migrations. <a class="fact-source" href="https://en.wikipedia.org/wiki/Passenger_pigeon">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AMartha_last_passenger_pigeon_1912.jpg">Enno Meyer</a> / <a href="https://commons.wikimedia.org/wiki/File%3AMartha_last_passenger_pigeon_1912.jpg">Public domain</a> (Wikimedia Commons)</p>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-frame">
+        <img src="/assets/animals/great-auk.webp" width="1200" height="1600" alt="Great auk" loading="lazy" decoding="async">
+      </div>
+      <h3 class="catalog-name">Great auk</h3>
+      <p class="catalog-cat"><a href="/extinct/">Extinct</a></p>
+      <p class="catalog-fact">Lived in the North Atlantic as a flightless alcid, and was hunted to extinction in the mid-19th century. <a class="fact-source" href="https://en.wikipedia.org/wiki/Great_auk">Source</a></p>
+      <p class="catalog-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGreat_Auk_monument.jpg">Bruce McAdam</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGreat_Auk_monument.jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+    </article>
+      </div>
+    </section>
+    <section class="below">
+      <div class="wrap">
+        <div class="block" id="more">
+          <h2>More animal pages</h2>
+          <ul class="internal-links">
+              <li><a href="/">Random Animal Generator</a></li>
+              <li><a href="/mammals/">Random mammal generator</a></li>
+              <li><a href="/birds/">Random bird generator</a></li>
+              <li><a href="/ocean/">Random ocean animals</a></li>
+              <li><a href="/reptiles/">Random reptile generator</a></li>
+              <li><a href="/extinct/">Extinct animals</a></li>
+              <li><a href="/animals/">Random animal list</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Random Animal Generator</p>
+      <nav class="footer-nav" aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
+    </div>
+  </footer>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
