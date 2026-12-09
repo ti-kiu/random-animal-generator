@@ -50,6 +50,26 @@ CATEGORY_BUTTON = {
     "ocean": "Generate an ocean animal",
 }
 
+# JPEG social previews in assets/og/, same convention as the red fox file
+# (max width 1200, at most 150KB). Library WebP files are not used here.
+OG_IMAGE = {
+    "mammals": "red-fox-alaska-smith.jpg",
+    "birds": "wandering-albatross.jpg",
+    "ocean": "humpback-whale.jpg",
+    "reptiles": "nile-crocodile.jpg",
+    "extinct": "woolly-mammoth.jpg",
+    "wheel": "red-fox-alaska-smith.jpg",
+    "animals": "red-fox-alaska-smith.jpg",
+}
+
+CATEGORY_DESCRIPTION = {
+    "mammals": "Random mammal generator: pull one mammal from 40, with a licensed photo and one sourced fact.",
+    "birds": "Random bird generator: pull one bird from 20, with a licensed photo and one sourced fact.",
+    "ocean": "Random ocean animals: pull one ocean animal from 18, with a licensed photo and one sourced fact.",
+    "reptiles": "Random reptile generator: pull one reptile from 12, with a licensed photo and one sourced fact.",
+    "extinct": "Extinct animals: pull one extinct animal from 12, with a licensed photo and one sourced fact.",
+}
+
 ESSAY_DIR = Path(__file__).resolve().parent / "essays"
 ESSAY_KEYS = ("mammals", "birds", "ocean", "reptiles", "extinct", "animals", "wheel")
 
@@ -131,7 +151,7 @@ def more_links(current: str) -> str:
     return "\n".join(items)
 
 
-def head(title: str, description: str, path: str) -> str:
+def head(title: str, description: str, path: str, og_image: str) -> str:
     canonical = ORIGIN + path
     ld = {
         "@context": "https://schema.org",
@@ -153,7 +173,7 @@ def head(title: str, description: str, path: str) -> str:
   <link rel="canonical" href="{esc(canonical)}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
-  <meta property="og:image" content="{ORIGIN}/assets/og/red-fox-alaska-smith.jpg">
+  <meta property="og:image" content="{ORIGIN}/assets/og/{esc(og_image)}">
   <meta property="og:url" content="{esc(canonical)}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -337,12 +357,12 @@ def wheel_tool() -> str:
     </section>"""
 
 
-def page_shell(title: str, description: str, path: str, body_attrs: str, main: str, script: str = "", wheel_view: bool = False) -> str:
+def page_shell(title: str, description: str, path: str, body_attrs: str, main: str, script: str = "", wheel_view: bool = False, og_image: str = OG_IMAGE["animals"]) -> str:
     script_tag = f"\n  <script src=\"/js/app.js\" defer></script>" if script else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-{head(title, description, path)}
+{head(title, description, path, og_image)}
 </head>
 <body {body_attrs}>
 {header(wheel_view)}
@@ -376,10 +396,12 @@ def build_wheel(animals: list[dict]) -> str:
         main,
         script="app",
         wheel_view=True,
+        og_image=OG_IMAGE["wheel"],
     )
 
 
-def build_category(key: str, animals: list[dict], title: str, h1: str, description: str, grid_title: str) -> str:
+def build_category(key: str, animals: list[dict], title: str, h1: str, grid_title: str) -> str:
+    description = CATEGORY_DESCRIPTION[key]
     group = [animal for animal in animals if animal["category"] == key]
     main = "\n".join([
         category_tool(key, group, h1),
@@ -394,6 +416,7 @@ def build_category(key: str, animals: list[dict], title: str, h1: str, descripti
         f'class="page-home view-card page-category" data-default-filter="{key}" data-lock-path="true"',
         main,
         script="app",
+        og_image=OG_IMAGE[key],
     )
 
 
@@ -465,7 +488,6 @@ def main() -> int:
             animals,
             "Random Mammal Generator — Mammals with a Licensed Photo & One Fact",
             "Random Mammal Generator",
-            "Browse the 40 mammals in this library, each with a licensed picture, an English name, and one sourced fact.",
             "Mammals in this library",
         ),
         "birds": build_category(
@@ -473,7 +495,6 @@ def main() -> int:
             animals,
             "Random Bird Generator — Birds with a Licensed Photo & One Fact",
             "Random Bird Generator",
-            "Browse the 20 birds in this library, each with a licensed picture, an English name, and one sourced fact.",
             "Birds in this library",
         ),
         "ocean": build_category(
@@ -481,7 +502,6 @@ def main() -> int:
             animals,
             "Random Ocean Animals — Ocean Animals with Licensed Photos",
             "Random Ocean Animals",
-            "Browse the 18 ocean animals in this library, each with a licensed picture, an English name, and one sourced fact.",
             "Ocean animals in this library",
         ),
         "reptiles": build_category(
@@ -489,7 +509,6 @@ def main() -> int:
             animals,
             "Random Reptile Generator — Reptiles with a Licensed Photo & One Fact",
             "Random Reptile Generator",
-            "Browse the 12 reptiles in this library, each with a licensed picture, an English name, and one sourced fact.",
             "Reptiles in this library",
         ),
         "extinct": build_category(
@@ -497,7 +516,6 @@ def main() -> int:
             animals,
             "Extinct Animals — Licensed Pictures and One Fact Each",
             "Extinct Animals",
-            "Browse the 12 extinct animals in this library, each with a licensed picture, an English name, and one sourced fact.",
             "Extinct animals in this library",
         ),
         "animals": build_animals(animals),
