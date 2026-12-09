@@ -114,17 +114,20 @@ def verify() -> list[str]:
             errors.append(f"non-WebP animal image in dist/: {rel}")
         if rel.startswith("_source-images/"):
             errors.append(f"source photograph leaked into dist/: {rel}")
-    og = DIST / "assets" / "og" / "red-fox-alaska-smith.jpg"
+    og_dir = DIST / "assets" / "og"
+    og = og_dir / "red-fox-alaska-smith.jpg"
     if not og.is_file():
         errors.append("missing dist/assets/og/red-fox-alaska-smith.jpg for og:image")
+    if og_dir.is_dir():
+        for image in sorted(og_dir.glob("*.jpg")):
+            if image.stat().st_size > 150_000:
+                errors.append(f"og:image JPEG over 150KB: {image.name} {image.stat().st_size} bytes")
     webps = list((DIST / "assets" / "animals").glob("*.webp")) if (DIST / "assets" / "animals").exists() else []
     if len(webps) != 102:
         errors.append(f"expected 102 WebP files in dist/assets/animals, found {len(webps)}")
     overs = [p for p in webps if p.stat().st_size > 150_000]
     if overs:
         errors.append("WebP over 150KB: " + ", ".join(p.name for p in overs))
-    if og.is_file() and og.stat().st_size > 150_000:
-        errors.append(f"og:image JPEG over 150KB: {og.stat().st_size} bytes")
     home = (DIST / "index.html").read_text(encoding="utf-8") if (DIST / "index.html").is_file() else ""
     if home:
         if _tag_text(home, r"<title>(.*?)</title>") != HOME_TITLE:
@@ -145,6 +148,14 @@ def verify() -> list[str]:
         canonical = f"https://randomanimalgenerator.one/{name}/"
         if f'<link rel="canonical" href="{canonical}">' not in document:
             errors.append(f"{name}: canonical is not {canonical}")
+        og_match = re.search(
+            r'<meta property="og:image" content="https://randomanimalgenerator.one/(assets/og/[^"]+\.jpg)">',
+            document,
+        )
+        if not og_match:
+            errors.append(f"{name}: og:image is not an absolute assets/og JPEG")
+        elif not (DIST / og_match.group(1)).is_file():
+            errors.append(f"{name}: og:image file missing: {og_match.group(1)}")
         if canonical not in sitemap:
             errors.append(f"sitemap missing {canonical}")
         if re.search(r"noindex", document, re.I):
