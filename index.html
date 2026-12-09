@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Random Animal Generator — Random Animal, Animal Wheel &amp; Animal Picker</title>
+  <title>Random Animal Generator — Random Animal with a Licensed Photo &amp; One Fact</title>
   <meta name="description" content="Generate a random animal with a licensed picture, an English name, and a short fact. Filter by type, then re-roll, save on this device, or share a link.">
   <link rel="canonical" href="https://randomanimalgenerator.one/">
-  <meta property="og:title" content="Random Animal Generator — Random Animal, Animal Wheel &amp; Animal Picker">
+  <meta property="og:title" content="Random Animal Generator — Random Animal with a Licensed Photo &amp; One Fact">
   <meta property="og:description" content="Generate a random animal with a licensed picture, an English name, and a short fact. Filter by type, then re-roll, save on this device, or share a link.">
   <meta property="og:image" content="https://randomanimalgenerator.one/assets/og/red-fox-alaska-smith.jpg">
   <meta property="og:url" content="https://randomanimalgenerator.one/">
@@ -44,12 +44,24 @@
         <span class="view-label" id="view-label">View</span>
         <div class="view-switch" role="radiogroup" aria-labelledby="view-label" aria-label="Switch between card view and wheel view">
           <a class="view-opt" id="view-card" href="/" role="radio" aria-checked="true" aria-current="true">Card</a>
-          <a class="view-opt" id="view-wheel" href="/?view=wheel" role="radio" aria-checked="false">Wheel</a>
+          <a class="view-opt" id="view-wheel" href="/wheel/" role="radio" aria-checked="false">Wheel</a>
         </div>
-        <p class="view-hint">Card or wheel view — same page, same animals.</p>
+        <p class="view-hint">Card stays on this page. Wheel opens the animal wheel.</p>
       </div>
     </div>
   </header>
+  <nav class="explore-nav" aria-label="Animal pages">
+    <div class="wrap">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/wheel/">Animal wheel</a>
+      <a href="/mammals/">Mammals</a>
+      <a href="/birds/">Birds</a>
+      <a href="/ocean/">Ocean</a>
+      <a href="/reptiles/">Reptiles</a>
+      <a href="/extinct/">Extinct</a>
+      <a href="/animals/">All animals</a>
+    </div>
+  </nav>
   <main>
     <section class="tool" id="tool" tabindex="-1">
       <div class="wrap tool-grid">
@@ -60,11 +72,11 @@
               <span class="filter-label" id="filter-label">Filter</span>
               <div class="chips" role="radiogroup" aria-labelledby="filter-label">
                 <a class="chip is-selected" data-filter="all" href="/" role="radio" aria-checked="true" aria-current="true">All</a>
-                <a class="chip" data-filter="mammals" href="/?filter=mammals" role="radio" aria-checked="false">Mammals</a>
-                <a class="chip" data-filter="birds" href="/?filter=birds" role="radio" aria-checked="false">Birds</a>
-                <a class="chip" data-filter="ocean" href="/?filter=ocean" role="radio" aria-checked="false">Ocean</a>
-                <a class="chip" data-filter="reptiles" href="/?filter=reptiles" role="radio" aria-checked="false">Reptiles</a>
-                <a class="chip" data-filter="extinct" href="/?filter=extinct" role="radio" aria-checked="false">Extinct</a>
+                <a class="chip" data-filter="mammals" href="/mammals/" role="radio" aria-checked="false">Mammals</a>
+                <a class="chip" data-filter="birds" href="/birds/" role="radio" aria-checked="false">Birds</a>
+                <a class="chip" data-filter="ocean" href="/ocean/" role="radio" aria-checked="false">Ocean</a>
+                <a class="chip" data-filter="reptiles" href="/reptiles/" role="radio" aria-checked="false">Reptiles</a>
+                <a class="chip" data-filter="extinct" href="/extinct/" role="radio" aria-checked="false">Extinct</a>
               </div>
             </div>
             <div class="primary-slot primary-slot--tool">
@@ -76,7 +88,7 @@
         <div class="result-plate" id="result-plate">
             <p class="result-label">Your random animal:</p>
               <div class="result-image-frame" id="result-image-frame">
-                <img class="result-art" id="result-art" src="assets/animals/red-fox-alaska-smith.webp" width="1200" height="868" alt="Red fox">
+                <img class="result-art" id="result-art" src="/assets/animals/red-fox-alaska-smith.webp" width="1200" height="868" alt="Red fox">
               </div>
             <p class="result-name" id="result-name">Red fox</p>
             <p class="result-fact" id="result-fact">Among living carnivores, this fox occurs naturally across more of the Northern Hemisphere than any other species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_fox">Source</a></p>
@@ -95,7 +107,7 @@
           <div class="block" id="ways">
             <h2>Ways to use a random animal</h2>
             <p>Use a result as a starting point for a drawing, a classroom activity, or a story. This version is a free tool. It does not create an account and does not show ads.</p>
-            <p>Want to use it like a spinner for a draw? This same tool is your animal wheel spinner.</p>
+            <p>Want to use it like a spinner for a draw? Open the <a href="/wheel/">animal wheel</a>. It uses this same library and starts in the round view.</p>
             <div class="use-grid">
               <div class="use-case">
                 <span class="use-index" aria-hidden="true">01</span>
@@ -125,7 +137,7 @@
               <li>Save stores the result on this device only. Share copies a link that opens the same animal.</li>
             </ol>
             <p>The generator draws from a curated library of licensed pictures. It is not an AI image generator, and it does not create a new picture on demand.</p>
-            <p>Wheel is a view mode on this page. It does not change the title, the page path, or the library. It is not a separate spinner-wheel product or game.</p>
+            <p>The <a href="/wheel/">animal wheel</a> is its own page. It draws from this same library and opens in the round view. It is not a game with a score or a prize.</p>
           </div>
 
           <div class="block" id="pictures">
@@ -142,11 +154,15 @@
 
           <div class="block" id="more">
             <h2>More random animals</h2>
-            <p class="lead-line">Try another filter on this generator:</p>
+            <p class="lead-line">Open a page of its own:</p>
             <ul class="internal-links">
-              <li><a href="/?filter=mammals">Random mammals</a></li>
-              <li><a href="/?filter=birds">Random birds</a></li>
-              <li><a href="/?filter=ocean">Random ocean animals</a></li>
+              <li><a href="/wheel/">Animal wheel</a></li>
+              <li><a href="/mammals/">Random mammal generator</a></li>
+              <li><a href="/birds/">Random bird generator</a></li>
+              <li><a href="/ocean/">Random ocean animals</a></li>
+              <li><a href="/reptiles/">Random reptile generator</a></li>
+              <li><a href="/extinct/">Extinct animals</a></li>
+              <li><a href="/animals/">Random animal list</a></li>
             </ul>
           </div>
 
@@ -160,7 +176,7 @@
               <dt>Can I reuse the pictures?</dt>
               <dd>Only under each image’s stated licence. Check the credit on the result before you reuse a picture. You do not receive the copyright in the image.</dd>
               <dt>What does Wheel view do?</dt>
-              <dd>Wheel is a view mode on this page. You still get a random animal from the same library. It is not a separate game or spinner-wheel site.</dd>
+              <dd>Wheel opens the <a href="/wheel/">animal wheel</a> page. You still get a random animal from the same library, shown in the round view. It is not a game with a score or a prize.</dd>
               <dt>Are the short facts accurate?</dt>
               <dd>They are short facts for inspiration and general interest. They may be simplified or out of date. Confirm a fact with a reliable source if you need it for teaching, publishing, or research.</dd>
             </dl>
