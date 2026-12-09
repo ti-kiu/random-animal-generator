@@ -42,6 +42,13 @@ CATEGORY_LABEL = {
 }
 
 CATEGORY_ORDER = ("mammals", "birds", "ocean", "reptiles", "extinct")
+CATEGORY_BUTTON = {
+    "birds": "Generate a bird",
+    "mammals": "Generate a mammal",
+    "reptiles": "Generate a reptile",
+    "extinct": "Generate an extinct animal",
+    "ocean": "Generate an ocean animal",
+}
 
 ESSAY_DIR = Path(__file__).resolve().parent / "essays"
 ESSAY_KEYS = ("mammals", "birds", "ocean", "reptiles", "extinct", "animals", "wheel")
@@ -237,6 +244,57 @@ def grid_section(animals: list[dict], heading: str, heading_id: str, show_catego
     </section>"""
 
 
+def sibling_links(current: str) -> str:
+    links = []
+    for key in CATEGORY_ORDER:
+        if key == current:
+            continue
+        links.append(f'<a href="/{key}/">{esc(CATEGORY_LABEL[key])}</a>')
+    return "\n                ".join(links)
+
+
+def result_plate(animal: dict) -> str:
+    src = esc(asset_url(animal["image"]))
+    width = int(animal.get("imageWidth") or 1200)
+    height = int(animal.get("imageHeight") or 900)
+    alt = esc(animal.get("alt") or animal["name"])
+    return f"""        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="{src}" width="{width}" height="{height}" alt="{alt}">
+              </div>
+            <p class="result-name" id="result-name">{esc(animal["name"])}</p>
+            <p class="result-fact" id="result-fact">{fact_html(animal)}</p>
+            <p class="result-credit" id="result-credit">{credit_html(animal)}</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>"""
+
+
+def category_tool(key: str, group: list[dict], h1: str) -> str:
+    return f"""    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">{esc(h1)}</h1>
+          <div class="tool-controls">
+            <nav class="sibling-links" aria-label="Other categories">
+                {sibling_links(key)}
+            </nav>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">{esc(CATEGORY_BUTTON[key])}</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+{result_plate(group[0])}
+      </div>
+    </section>"""
+
+
 def wheel_tool() -> str:
     return """    <section class="tool" id="tool" tabindex="-1">
       <div class="wrap tool-grid">
@@ -324,10 +382,8 @@ def build_wheel(animals: list[dict]) -> str:
 def build_category(key: str, animals: list[dict], title: str, h1: str, description: str, grid_title: str) -> str:
     group = [animal for animal in animals if animal["category"] == key]
     main = "\n".join([
-        f"""    <header class="wrap catalog-heading">
-      <h1 class="tool-h1">{esc(h1)}</h1>
-    </header>""",
-        essay_block(key, "below catalog-intro"),
+        category_tool(key, group, h1),
+        essay_block(key, "below"),
         grid_section(group, grid_title, f"{key}-grid", False),
         more_block(f"/{key}/"),
     ])
@@ -335,8 +391,9 @@ def build_category(key: str, animals: list[dict], title: str, h1: str, descripti
         title,
         description,
         f"/{key}/",
-        'class="page-catalog"',
+        f'class="page-home view-card page-category" data-default-filter="{key}" data-lock-path="true"',
         main,
+        script="app",
     )
 
 

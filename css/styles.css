@@ -172,6 +172,7 @@ a:hover { color: var(--sienna-deep); }
 
 .tool-h1 { order: 0; }
 .filter-block { order: 1; }
+.sibling-links { order: 1; }
 .tool-grid > .result-plate { order: 2; }
 .primary-slot { order: 3; }
 .keyboard-hint { order: 4; }
@@ -206,6 +207,24 @@ a:hover { color: var(--sienna-deep); }
   flex-wrap: wrap;
   gap: 6px;
 }
+
+.sibling-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin: 0 0 var(--s-5);
+  font-family: var(--font-ui);
+  font-size: var(--fs-14);
+  font-weight: 600;
+}
+
+.sibling-links a {
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.sibling-links a:hover { color: var(--sienna); }
 
 .chip {
   display: inline-flex;

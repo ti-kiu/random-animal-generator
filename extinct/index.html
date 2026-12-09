@@ -31,7 +31,7 @@
 }
   </script>
 </head>
-<body class="page-catalog">
+<body class="page-home view-card page-category" data-default-filter="extinct" data-lock-path="true">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap site-header-inner">
@@ -54,10 +54,41 @@
     </div>
   </nav>
   <main id="content">
-    <header class="wrap catalog-heading">
-      <h1 class="tool-h1">Extinct Animals</h1>
-    </header>
-    <section class="below catalog-intro">
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Extinct Animals</h1>
+          <div class="tool-controls">
+            <nav class="sibling-links" aria-label="Other categories">
+                <a href="/mammals/">Mammals</a>
+                <a href="/birds/">Birds</a>
+                <a href="/ocean/">Ocean</a>
+                <a href="/reptiles/">Reptiles</a>
+            </nav>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate an extinct animal</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="/assets/animals/woolly-mammoth.webp" width="1200" height="838" alt="Woolly mammoth">
+              </div>
+            <p class="result-name" id="result-name">Woolly mammoth</p>
+            <p class="result-fact" id="result-fact">Lived from the Middle Pleistocene into the Holocene; its closest living relative is the Asian elephant. <a class="fact-source" href="https://en.wikipedia.org/wiki/Woolly_mammoth">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AWoolly_Mammoth-RBC.jpg">WolfmanSF</a> / <a href="https://commons.wikimedia.org/wiki/File%3AWoolly_Mammoth-RBC.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+    <section class="below">
       <div class="wrap">
         <div class="category-copy">
           <p>Extinction is the end of a species when its last member dies. It can also be functionally extinct earlier, when survivors cannot recover (<a href="https://en.wikipedia.org/wiki/Extinction">Wikipedia, Extinction</a>). The IUCN Red List uses a tighter test for Extinct (EX): no reasonable doubt that the last individual has died, presumed only after exhaustive surveys across the historic range fail to find one (<a href="https://nc.iucnredlist.org/redlist/content/attachment_files/RedListGuidelines.pdf">IUCN Red List Guidelines, version 16, 2024</a>).</p>
@@ -195,5 +226,6 @@
       <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
     </div>
   </footer>
+  <script src="/js/app.js" defer></script>
 </body>
 </html>

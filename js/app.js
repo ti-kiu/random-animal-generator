@@ -103,7 +103,21 @@
     return choices[Math.floor(Math.random() * choices.length)];
   }
 
+  function pageDefaultFilter() {
+    var body = document.body;
+    var value = body && body.getAttribute("data-default-filter");
+    if (!value || value === "all" || FILTERS.indexOf(value) < 0) return "";
+    return value;
+  }
+
   function shareUrlFor(animal, filter) {
+    var locked = pageDefaultFilter();
+    // A category page shares that page plus the animal. It does not add ?filter=.
+    if (locked) {
+      var url = new URL("/" + locked + "/", PUBLIC_ORIGIN);
+      if (animal) url.searchParams.set("animal", animal.slug);
+      return url.toString();
+    }
     var url = new URL("/", PUBLIC_ORIGIN);
     if (animal) url.searchParams.set("animal", animal.slug);
     if (filter && filter !== "all") url.searchParams.set("filter", filter);
@@ -450,9 +464,10 @@
   function applyFromLocation(opts) {
     opts = opts || {};
     var params = new URLSearchParams(location.search);
-    var filter = normalizeFilter(params.get("filter"));
+    var lockedFilter = pageDefaultFilter();
+    var filter = lockedFilter || normalizeFilter(params.get("filter"));
     var viewParam = params.get("view");
-    var view = viewParam ? normalizeView(viewParam) : pageDefaultView();
+    var view = lockedFilter ? "card" : (viewParam ? normalizeView(viewParam) : pageDefaultView());
     var slug = params.get("animal");
     currentFilter = filter;
     currentView = view;
@@ -461,7 +476,8 @@
 
     if (slug) {
       var found = library.find(function (a) { return a.slug === slug; });
-      if (found) {
+      var inPool = found && (!lockedFilter || found.category === lockedFilter);
+      if (inPool) {
         showAnimal(found, { animate: !opts.initial });
         replaceURL(true);
       } else {

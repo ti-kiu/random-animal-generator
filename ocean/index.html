@@ -31,7 +31,7 @@
 }
   </script>
 </head>
-<body class="page-catalog">
+<body class="page-home view-card page-category" data-default-filter="ocean" data-lock-path="true">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap site-header-inner">
@@ -54,10 +54,41 @@
     </div>
   </nav>
   <main id="content">
-    <header class="wrap catalog-heading">
-      <h1 class="tool-h1">Random Ocean Animals</h1>
-    </header>
-    <section class="below catalog-intro">
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Random Ocean Animals</h1>
+          <div class="tool-controls">
+            <nav class="sibling-links" aria-label="Other categories">
+                <a href="/mammals/">Mammals</a>
+                <a href="/birds/">Birds</a>
+                <a href="/reptiles/">Reptiles</a>
+                <a href="/extinct/">Extinct</a>
+            </nav>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate an ocean animal</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="/assets/animals/blue-whale.webp" width="1200" height="800" alt="Blue whale">
+              </div>
+            <p class="result-name" id="result-name">Blue whale</p>
+            <p class="result-fact" id="result-fact">The largest animal known to have lived, this baleen whale feeds mainly on krill. <a class="fact-source" href="https://en.wikipedia.org/wiki/Blue_whale">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3ABeaty_Blue_Whale_1.jpg">Xicotencatl</a> / <a href="https://commons.wikimedia.org/wiki/File%3ABeaty_Blue_Whale_1.jpg">CC BY-SA 3.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+    <section class="below">
       <div class="wrap">
         <div class="category-copy">
           <p>Random ocean animals, on this page, means the ocean group in this site's library. The group is a habitat shelf, not a biological class. The U.S. Geological Survey says the global ocean covers 71 percent of Earth's surface (<a href="https://www.usgs.gov/science/science-explorer/ocean">U.S. Geological Survey</a>). NOAA describes marine life as running from single-celled plankton to the blue whale, the largest animal on Earth (<a href="https://www.noaa.gov/education/resource-collections/marine-life">NOAA, marine life</a>).</p>
@@ -243,5 +274,6 @@
       <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
     </div>
   </footer>
+  <script src="/js/app.js" defer></script>
 </body>
 </html>

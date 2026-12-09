@@ -155,6 +155,17 @@ def verify() -> list[str]:
             errors.append(f"{name}: unexpected title")
         if _tag_text(document, r"<h1\b[^>]*>(.*?)</h1>") != PAGE_H1[name]:
             errors.append(f"{name}: unexpected h1")
+        if name in {"birds", "mammals", "reptiles", "extinct", "ocean"}:
+            if "?filter=" in document or "?view=" in document:
+                errors.append(f"{name}: query filter or view URL in the page")
+            if 'data-lock-path="true"' not in document:
+                errors.append(f"{name}: missing data-lock-path")
+            if f'data-default-filter="{name}"' not in document:
+                errors.append(f"{name}: missing locked category")
+            if "view-switch" in document or 'class="chip' in document:
+                errors.append(f"{name}: wheel switch or filter chips are present")
+            if 'id="btn-generate"' not in document:
+                errors.append(f"{name}: missing generate button")
         copy = re.search(r'<div class="category-copy">(.*?)</div>', document, re.S)
         if not copy:
             errors.append(f"{name}: missing category description")

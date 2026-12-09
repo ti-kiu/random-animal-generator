@@ -31,7 +31,7 @@
 }
   </script>
 </head>
-<body class="page-catalog">
+<body class="page-home view-card page-category" data-default-filter="mammals" data-lock-path="true">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap site-header-inner">
@@ -54,16 +54,47 @@
     </div>
   </nav>
   <main id="content">
-    <header class="wrap catalog-heading">
-      <h1 class="tool-h1">Random Mammal Generator</h1>
-    </header>
-    <section class="below catalog-intro">
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Random Mammal Generator</h1>
+          <div class="tool-controls">
+            <nav class="sibling-links" aria-label="Other categories">
+                <a href="/birds/">Birds</a>
+                <a href="/ocean/">Ocean</a>
+                <a href="/reptiles/">Reptiles</a>
+                <a href="/extinct/">Extinct</a>
+            </nav>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate a mammal</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="/assets/animals/red-fox-alaska-smith.webp" width="1200" height="868" alt="Red fox">
+              </div>
+            <p class="result-name" id="result-name">Red fox</p>
+            <p class="result-fact" id="result-fact">Among living carnivores, this fox occurs naturally across more of the Northern Hemisphere than any other species. <a class="fact-source" href="https://en.wikipedia.org/wiki/Red_fox">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">Gregory &quot;Slobirdr&quot; Smith</a> / <a href="https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg">CC BY-SA 2.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+    <section class="below">
       <div class="wrap">
         <div class="category-copy">
           <p>Mammals are the class Mammalia. The American Society of Mammalogists singles out three shared traits: a coat of hair, milk produced for the young, and skeletal features that are especially clear in the skull (<a href="https://mammalsociety.org/about-mammals">American Society of Mammalogists</a>). Mammals make their own body heat. The coat holds a layer of air against the skin, which slows heat loss, and mammary glands supply milk to the newborn (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>).</p>
 <p>OpenStax divides modern mammals into monotremes, marsupials, and eutherians, also called placental mammals. Monotremes lay eggs. Three living species are known, the platypus and two echidnas, and the eggs are leathery. Most marsupials, including kangaroos and koalas, give birth while the young are still very undeveloped, and those young usually keep nursing in a pouch. Eutherian mammals carry a complex placenta during gestation (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>).</p>
 <p>Version 2.5 of the Mammal Diversity Database, released on 28 July 2026, lists 6,904 species. Of those, 6,791 are extant, including 17 domestic species and 6,774 living wild species, and 113 are recently extinct, which the database treats as extinction since about 1500 (<a href="https://www.mammaldiversity.org/">Mammal Diversity Database</a>). It tracks living and recently lost species, not every fossil mammal.</p>
-<p>This random mammal generator shows the 40 mammals in this site's library. Each card has a licensed picture, an English name, and one short fact with a source link. The library has no scientific-name field, so this page does not add one (<a href="https://randomanimalgenerator.one/data/animals.json">animal library</a>, <a href="https://randomanimalgenerator.one/data/animals.schema.json">library schema</a>). Use the source on a card before you rely on a fact for teaching or publication.</p>
+<p>This random mammal generator shows the 40 mammals in this site's library. Each card has a licensed picture, an English name, and one short fact with a source link. Use the source on a card before you rely on a fact for teaching or publication.</p>
         </div>
       </div>
     </section>
@@ -419,5 +450,6 @@
       <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
     </div>
   </footer>
+  <script src="/js/app.js" defer></script>
 </body>
 </html>

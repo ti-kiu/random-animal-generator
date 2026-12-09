@@ -31,7 +31,7 @@
 }
   </script>
 </head>
-<body class="page-catalog">
+<body class="page-home view-card page-category" data-default-filter="reptiles" data-lock-path="true">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap site-header-inner">
@@ -54,16 +54,47 @@
     </div>
   </nav>
   <main id="content">
-    <header class="wrap catalog-heading">
-      <h1 class="tool-h1">Random Reptile Generator</h1>
-    </header>
-    <section class="below catalog-intro">
+    <section class="tool" id="tool" tabindex="-1">
+      <div class="wrap tool-grid">
+        <div class="tool-left">
+          <h1 class="tool-h1">Random Reptile Generator</h1>
+          <div class="tool-controls">
+            <nav class="sibling-links" aria-label="Other categories">
+                <a href="/mammals/">Mammals</a>
+                <a href="/birds/">Birds</a>
+                <a href="/ocean/">Ocean</a>
+                <a href="/extinct/">Extinct</a>
+            </nav>
+            <div class="primary-slot primary-slot--tool">
+              <button class="cta-generate" id="btn-generate" type="button">Generate a reptile</button>
+            </div>
+            <p class="keyboard-hint">Press Space to re-roll, or S to share.</p>
+          </div>
+        </div>
+        <div class="result-plate" id="result-plate">
+            <p class="result-label">Your random animal:</p>
+              <div class="result-image-frame" id="result-image-frame">
+                <img class="result-art" id="result-art" src="/assets/animals/green-iguana.webp" width="1200" height="800" alt="Green iguana">
+              </div>
+            <p class="result-name" id="result-name">Green iguana</p>
+            <p class="result-fact" id="result-fact">A large, mostly plant-eating, tree-living lizard, native from southern Brazil and Paraguay north to Mexico. <a class="fact-source" href="https://en.wikipedia.org/wiki/Green_iguana">Source</a></p>
+            <p class="result-credit" id="result-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGreen_iguana_%28Iguana_iguana%29_juvenile_head.jpg">Charles J. Sharp</a> / <a href="https://commons.wikimedia.org/wiki/File%3AGreen_iguana_%28Iguana_iguana%29_juvenile_head.jpg">CC BY-SA 4.0</a> (Wikimedia Commons)</p>
+            <div class="result-actions" id="result-actions">
+              <button class="cta-reroll" id="btn-reroll" type="button">Re-roll</button>
+              <button class="cta-save" id="btn-save" type="button">Save</button>
+              <button class="cta-share" id="btn-share" type="button">Share</button>
+            </div>
+            <div id="result-status"></div>
+        </div>
+      </div>
+    </section>
+    <section class="below">
       <div class="wrap">
         <div class="category-copy">
           <p>This random reptile generator uses the everyday grouping of living reptiles and keeps birds on their own page. OpenStax lists four living clades in class Reptilia: Crocodilia, Sphenodontia, Squamata, and Testudines. Those are the crocodilians, the tuatara, the lizards and snakes, and the turtles (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>). The same chapter says splitting amniotes into mammals, reptiles, and birds does not match evolutionary history, because birds descend from dinosaurs (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>). This library still stores birds in their own category (<a href="https://randomanimalgenerator.one/data/animals.json">animal library</a>).</p>
 <p>OpenStax describes reptile skin as containing keratin and waxy lipids that cut water loss, so reptiles breathe with lungs rather than through the skin. It calls reptiles ectotherms, animals whose main body heat comes from the surroundings, and it says they lay shelled eggs on land. Even aquatic reptiles, including sea turtles, return to land to lay eggs (<a href="https://openstax.org/books/concepts-biology/pages/15-6-vertebrates">OpenStax, Concepts of Biology, section 15.6</a>). NOAA notes that sea turtles breathe air and that adult females come ashore to nest (<a href="https://www.noaa.gov/education/resource-collections/marine-life/sea-turtles">NOAA, sea turtles</a>).</p>
 <p>As of January 2026, the Reptile Database counted 12,568 reptile species, with 27 in Crocodylia and 1 in Rhynchocephalia, the tuatara group (<a href="https://search.reptile-database.org/about/stats">Reptile Database species statistics</a>). That project counts living reptiles, not fossil species.</p>
-<p>The grid shows the 12 reptiles in this library. Cards use English names only, because the published data has no scientific-name field (<a href="https://randomanimalgenerator.one/data/animals.schema.json">library schema</a>). Each card has a licensed picture and one sourced fact. The set includes lizards, snakes, crocodilians, a tuatara, and the leatherback sea turtle (<a href="https://randomanimalgenerator.one/data/animals.json">animal library</a>). It is not the Reptile Database. Confirm a fact at its source before you use it for a class or a publication.</p>
+<p>The grid shows the 12 reptiles in this library. Each card has a licensed picture and one sourced fact. The set includes lizards, snakes, crocodilians, a tuatara, and the leatherback sea turtle (<a href="https://randomanimalgenerator.one/data/animals.json">animal library</a>). It is not the Reptile Database. Confirm a fact at its source before you use it for a class or a publication.</p>
         </div>
       </div>
     </section>
@@ -195,5 +226,6 @@
       <p class="footer-contact"><a href="mailto:support@randomanimalgenerator.one">support@randomanimalgenerator.one</a></p>
     </div>
   </footer>
+  <script src="/js/app.js" defer></script>
 </body>
 </html>
