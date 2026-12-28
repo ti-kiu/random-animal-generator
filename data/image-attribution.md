@@ -1,22 +1,22 @@
 # Image attribution ledger — W1 library
 
 - Project: Random Animal Generator
-- Fact check date: 2026-11-29 (Asia/Shanghai)
+- Build date: 2026-12-28 (Asia/Shanghai)
 - Rule: only Wikimedia Commons / CC0 / Public Domain / CC BY / CC BY-SA images, each confirmed from Commons extmetadata before download.
 - Do not scrape competitor sites or unattributed web images.
 - Short facts are paraphrases of the English Wikipedia lead (the dodo uses locked wording), each with a source URL and check date.
-- Adaptation notes stay in this ledger only; they are not shown on the page.
-- Entries in this ledger: 102
+- Entries in this ledger: 142
 
 ## Summary by category
 
-- mammals: 40
-- birds: 20
+- mammals: 60
+- birds: 40
 - ocean: 18
 - reptiles: 12
 - extinct: 12
 
-- Facts with a recorded source: 102
+- Facts marked verified: 0
+- Facts with a recorded source: 142
 
 ## Entries
 
@@ -379,7 +379,6 @@
 | Fact | This bulky, partly aquatic mammal is native to sub-Saharan Africa. |
 | Fact source | https://en.wikipedia.org/wiki/Hippopotamus |
 | Fact checked | 2026-11-29 |
-
 
 ### Plains zebra (`plains-zebra`)
 
@@ -1821,7 +1820,6 @@
 | Fact source | https://en.wikipedia.org/wiki/Tuatara |
 | Fact checked | 2026-11-29 |
 
-
 ### Woolly mammoth (`woolly-mammoth`)
 
 | Field | Value |
@@ -2061,4 +2059,804 @@
 | Fact | Lived in the North Atlantic as a flightless alcid, and was hunted to extinction in the mid-19th century. |
 | Fact source | https://en.wikipedia.org/wiki/Great_auk |
 | Fact checked | 2026-11-29 |
+
+### Red-tailed hawk (`red-tailed-hawk`)
+
+| Field | Value |
+|---|---|
+| Local filename | `red-tailed-hawk.webp` |
+| Source photograph | `_source-images/animals/red-tailed-hawk.jpg` |
+| Category | birds |
+| Author | Rhododendrites |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ARed-tailed_hawk_%2844371%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/7/76/Red-tailed_hawk_%2844371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `062e386704680ec3449283d7fbb1325ae129295a22065e08d428459865c1d8e5` |
+| Visible credit | Photo: Rhododendrites / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | In the United States this hawk is one of three species colloquially known as a "chickenhawk", though it rarely preys on standard-sized chickens. |
+| Fact source | https://en.wikipedia.org/wiki/Red-tailed_hawk |
+| Fact checked | 2026-12-28 |
+
+### Great blue heron (`great-blue-heron`)
+
+| Field | Value |
+|---|---|
+| Local filename | `great-blue-heron.webp` |
+| Source photograph | `_source-images/animals/great-blue-heron.jpg` |
+| Category | birds |
+| Author | Dori |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/3.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AGreat_Blue_Heron_0887.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/e/e1/Great_Blue_Heron_0887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `1c59b02f566ca6bc999909ea05c6775e5cdc6703ba94466186fb1cfbdd880580` |
+| Visible credit | Photo: Dori / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | Adult weight: about 2.1-2.5 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Great_blue_heron |
+| Fact checked | 2026-11-29 |
+
+### Great egret (`great-egret`)
+
+| Field | Value |
+|---|---|
+| Local filename | `great-egret.webp` |
+| Source photograph | `_source-images/animals/great-egret.jpg` |
+| Category | birds |
+| Author | Frank Schulenburg |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AGreat_Egret_during_mating_season_at_Smith_Oaks_Sanctuary%2C_High_Island.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/2/26/Great_Egret_during_mating_season_at_Smith_Oaks_Sanctuary%2C_High_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `441388861fac534affbb58642dc2ef1d9f4e43c98014b8809bc47cb90e3b07e9` |
+| Visible credit | Photo: Frank Schulenburg / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Distributed across most of the tropical and warmer temperate regions of the world, this heron builds tree nests near water and was hunted nearly to extinction for its plumes in the late 1800s. |
+| Fact source | https://en.wikipedia.org/wiki/Great_egret |
+| Fact checked | 2026-12-28 |
+
+### Barn swallow (`barn-swallow`)
+
+| Field | Value |
+|---|---|
+| Local filename | `barn-swallow.webp` |
+| Source photograph | `_source-images/animals/barn-swallow.jpg` |
+| Category | birds |
+| Author | Laitche |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ABarn_swallow_%28feeding%29_at_Tenn%C5%8Dji_Park_in_Osaka%2C_June_2016.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/c/cc/Barn_swallow_%28feeding%29_at_Tenn%C5%8Dji_Park_in_Osaka%2C_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `095a0d207d7e4309bfdb0a0429ac2fa85f8a090685b40a29c8f70978cc04e154` |
+| Visible credit | Photo: Laitche / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | In Anglophone Europe this bird is simply called the swallow, and it is the most widespread species of swallow in the world. |
+| Fact source | https://en.wikipedia.org/wiki/Barn_swallow |
+| Fact checked | 2026-12-28 |
+
+### Snowy owl (`snowy-owl`)
+
+| Field | Value |
+|---|---|
+| Local filename | `snowy-owl.webp` |
+| Source photograph | `_source-images/animals/snowy-owl.jpg` |
+| Category | birds |
+| Author | GT1976 |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3A2017-09-09_%28139%29_Bubo_scandiacus_%28Snowy_owl%29_at_castle_Oberkapfenberg.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/2/25/2017-09-09_%28139%29_Bubo_scandiacus_%28Snowy_owl%29_at_castle_Oberkapfenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `6e267d4f91977bc6121cba146e251addef598ed273a3fc9f03c29d7129cf797b` |
+| Visible credit | Photo: GT1976 / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Snowy owls are native to the Arctic regions of both North America and the Palearctic, breeding mainly on the tundra. |
+| Fact source | https://en.wikipedia.org/wiki/Snowy_owl |
+| Fact checked | 2026-12-28 |
+
+### Turkey vulture (`turkey-vulture`)
+
+| Field | Value |
+|---|---|
+| Local filename | `turkey-vulture.webp` |
+| Source photograph | `_source-images/animals/turkey-vulture.jpg` |
+| Category | birds |
+| Author | Charles J. Sharp |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ATurkey_vulture_%28Cathartes_aura%29_in_flight.JPG |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/40/Turkey_vulture_%28Cathartes_aura%29_in_flight.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `f0d59537d145467ee7dc1982d8d28e9162af7e03119715eed1079431dfd5796c` |
+| Visible credit | Photo: Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Also known as the turkey buzzard, it uses its keen eyesight and sense of smell to locate carrion across the Americas. |
+| Fact source | https://en.wikipedia.org/wiki/Turkey_vulture |
+| Fact checked | 2026-12-28 |
+
+### Wood duck (`wood-duck`)
+
+| Field | Value |
+|---|---|
+| Local filename | `wood-duck.webp` |
+| Source photograph | `_source-images/animals/wood-duck.jpg` |
+| Category | birds |
+| Author | Rhododendrites |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AWood_duck_female_%2873468%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/6/63/Wood_duck_female_%2873468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `973031f58f345ac7c1e01207aceba0a3d48cb8d1c3960e73ce8f570795075666` |
+| Visible credit | Photo: Rhododendrites / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The wood duck, or Carolina duck, is a partially migratory perching duck found in North America, and the male is among the most colorful of all waterfowl. |
+| Fact source | https://en.wikipedia.org/wiki/Wood_duck |
+| Fact checked | 2026-12-28 |
+
+### Whooping crane (`whooping-crane`)
+
+| Field | Value |
+|---|---|
+| Local filename | `whooping-crane.webp` |
+| Source photograph | `_source-images/animals/whooping-crane.jpg` |
+| Category | birds |
+| Author | U.S. Fish and Wildlife Service Headquarters |
+| Licence | Public domain |
+| Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AWhooping_crane_pair.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/7/7e/Whooping_crane_pair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `e7b8f52a4c17f84a736b1cc301b0488ec6cd434fdce7e46658d298eba32a7109` |
+| Visible credit | Photo: U.S. Fish and Wildlife Service Headquarters / Public domain (Wikimedia Commons) |
+| Fact | Adult weight: about 7.5 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Whooping_crane |
+| Fact checked | 2026-11-29 |
+
+### Barred owl (`barred-owl`)
+
+| Field | Value |
+|---|---|
+| Local filename | `barred-owl.webp` |
+| Source photograph | `_source-images/animals/barred-owl.jpg` |
+| Category | birds |
+| Author | Sixflashphoto |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AInnis_Woods_-_Barred_Owl_2.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/47/Innis_Woods_-_Barred_Owl_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `b7932b4d651b1023e8940e0fa1d44ded49e16a0e5fee387d5f49a48a2ab339ca` |
+| Visible credit | Photo: Sixflashphoto / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | A member of the true owl family Strigidae, the barred owl is largely nocturnal and known for its distinctive "who cooks for you" call. |
+| Fact source | https://en.wikipedia.org/wiki/Barred_owl |
+| Fact checked | 2026-12-28 |
+
+### Emu (`emu`)
+
+| Field | Value |
+|---|---|
+| Local filename | `emu.webp` |
+| Source photograph | `_source-images/animals/emu.jpg` |
+| Category | birds |
+| Author | Josh Valcarcel |
+| Licence | Public domain |
+| Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AJessica_Meir_official_portrait_in_an_EMU_%28B%26W%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/1/1d/Jessica_Meir_official_portrait_in_an_EMU_%28B%26W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `d71822c55efdcf8a8d6bf048baa4efbb5fa74f2a2e742e014e7d5020a6ee5677` |
+| Visible credit | Photo: Josh Valcarcel / Public domain (Wikimedia Commons) |
+| Fact | Adult weight: about 33-38 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Emu |
+| Fact checked | 2026-11-29 |
+
+### Southern cassowary (`southern-cassowary`)
+
+| Field | Value |
+|---|---|
+| Local filename | `southern-cassowary.webp` |
+| Source photograph | `_source-images/animals/southern-cassowary.jpg` |
+| Category | birds |
+| Author | Nick Hobgood |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/3.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ACasuarius_casuarius_Southern_Cassowary_Papua_New_Guinea_by_Nick_Hobgood.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/3/34/Casuarius_casuarius_Southern_Cassowary_Papua_New_Guinea_by_Nick_Hobgood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `3ef924ac47a7373c019cbfacc90a50b18f3330fbdb7e250bc6597f0b407641b0` |
+| Visible credit | Photo: Nick Hobgood / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | Southern cassowaries are among the largest birds in the world, smaller only than ostriches and emus, and are native to the tropical forests of New Guinea and northeastern Australia. |
+| Fact source | https://en.wikipedia.org/wiki/Southern_cassowary |
+| Fact checked | 2026-12-28 |
+
+### White stork (`white-stork`)
+
+| Field | Value |
+|---|---|
+| Local filename | `white-stork.webp` |
+| Source photograph | `_source-images/animals/white-stork.jpg` |
+| Category | birds |
+| Author | Richard Bartz |
+| Licence | CC BY-SA 2.5 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/2.5 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AWhite_Stork_Wei%C3%9Fstorch_Ciconia_ciconia.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/4e/White_Stork_Wei%C3%9Fstorch_Ciconia_ciconia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `f90ffa1c5d2f5318389d9144342115158bca21a097502d184a0105c66d661578` |
+| Visible credit | Photo: Richard Bartz / CC BY-SA 2.5 (Wikimedia Commons) |
+| Fact | Its plumage is mainly white with black flight feathers, and it is a long-distance migrant that winters in Africa from Europe. |
+| Fact source | https://en.wikipedia.org/wiki/White_stork |
+| Fact checked | 2026-12-28 |
+
+### Common cuckoo (`common-cuckoo`)
+
+| Field | Value |
+|---|---|
+| Local filename | `common-cuckoo.webp` |
+| Source photograph | `_source-images/animals/common-cuckoo.jpg` |
+| Category | birds |
+| Author | Tisha Mukherjee |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ACommon_Cuckoo_in_Ajodhya_Hills_June_2025_by_Tisha_Mukherjee_01.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/3/31/Common_Cuckoo_in_Ajodhya_Hills_June_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `8d153615d9b30c3e5c7fa7f719e39fdb5a4bd17a5c7791b6823cef3d88c9c9a9` |
+| Visible credit | Photo: Tisha Mukherjee / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The common cuckoo is a brood parasite: the female lays her eggs in the nests of other bird species, which then raise the cuckoo chick. |
+| Fact source | https://en.wikipedia.org/wiki/Common_cuckoo |
+| Fact checked | 2026-12-28 |
+
+### Eurasian magpie (`eurasian-magpie`)
+
+| Field | Value |
+|---|---|
+| Local filename | `eurasian-magpie.webp` |
+| Source photograph | `_source-images/animals/eurasian-magpie.jpg` |
+| Category | birds |
+| Author | Alexis Lours |
+| Licence | CC BY 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AEurasian_magpie_2022_04_22.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/e/e1/Eurasian_magpie_2022_04_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `ff42a07393f2b34421fec915d9620c269a8889556798d00dcae23a45760f7921` |
+| Visible credit | Photo: Alexis Lours / CC BY 4.0 (Wikimedia Commons) |
+| Fact | The Eurasian magpie is one of the few bird species known to pass the mirror test, a measure of self-recognition. |
+| Fact source | https://en.wikipedia.org/wiki/Eurasian_magpie |
+| Fact checked | 2026-12-28 |
+
+### Black-capped chickadee (`black-capped-chickadee`)
+
+| Field | Value |
+|---|---|
+| Local filename | `black-capped-chickadee.webp` |
+| Source photograph | `_source-images/animals/black-capped-chickadee.jpg` |
+| Category | birds |
+| Author | No machine-readable author provided. Mdf assumed (based on copyright claims). |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | http://creativecommons.org/licenses/by-sa/3.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3APoecile-atricapilla-001.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/4a/Poecile-atricapilla-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `25644f21637dc1a45281e1a0af933d3535889950492134c5b708db000dcf76f9` |
+| Visible credit | Photo: No machine-readable author provided. Mdf assumed (based on copyright claims). / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | It has a distinct black cap on its head, a black bib underneath, and white cheeks, and it hides food in caches to survive the winter. |
+| Fact source | https://en.wikipedia.org/wiki/Black-capped_chickadee |
+| Fact checked | 2026-12-28 |
+
+### Northern cardinal (`northern-cardinal`)
+
+| Field | Value |
+|---|---|
+| Local filename | `northern-cardinal.webp` |
+| Source photograph | `_source-images/animals/northern-cardinal.jpg` |
+| Category | birds |
+| Author | Rhododendrites |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ANorthern_cardinal_female_in_CP_%2802035%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/7/77/Northern_cardinal_female_in_CP_%2802035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `c45127efef842bf65f6d2af80fe7a29011bd02d4ba588a82672a6c240615f8e9` |
+| Visible credit | Photo: Rhododendrites / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The northern cardinal is found from southeastern Canada through the eastern United States to Mexico and Central America, and the male is a brilliant red. |
+| Fact source | https://en.wikipedia.org/wiki/Northern_cardinal |
+| Fact checked | 2026-12-28 |
+
+### American robin (`american-robin`)
+
+| Field | Value |
+|---|---|
+| Local filename | `american-robin.webp` |
+| Source photograph | `_source-images/animals/american-robin.jpg` |
+| Category | birds |
+| Author | Rhododendrites |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AAmerican_robin_squeaking_%2830126%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/3/3b/American_robin_squeaking_%2830126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `927ab79e6e2c58081914e1480703713f4dbb92b0f6643df2dd55b51dd0d12150` |
+| Visible credit | Photo: Rhododendrites / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The American robin is a migratory songbird of the thrush family, widely accepted as the state bird of Connecticut, Michigan, and Wisconsin. |
+| Fact source | https://en.wikipedia.org/wiki/American_robin |
+| Fact checked | 2026-12-28 |
+
+### Scarlet macaw (`scarlet-macaw`)
+
+| Field | Value |
+|---|---|
+| Local filename | `scarlet-macaw.webp` |
+| Source photograph | `_source-images/animals/scarlet-macaw.jpg` |
+| Category | birds |
+| Author | Charles J. Sharp |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AScarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `e01655c2d0987d3672cbab7176542d8a437fc6459b0f1df71928263a83b5a614` |
+| Visible credit | Photo: Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The scarlet macaw is a large red, yellow, and blue parrot native to humid evergreen forests of tropical Central and South America. |
+| Fact source | https://en.wikipedia.org/wiki/Scarlet_macaw |
+| Fact checked | 2026-12-28 |
+
+### Sulphur-crested cockatoo (`sulphur-crested-cockatoo`)
+
+| Field | Value |
+|---|---|
+| Local filename | `sulphur-crested-cockatoo.webp` |
+| Source photograph | `_source-images/animals/sulphur-crested-cockatoo.jpg` |
+| Category | birds |
+| Author | Edward Lear |
+| Licence | Public domain |
+| Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ACacatua_galerita_-Plyctolophus_galeritus_Greater_Sulphur-crested_Cockatoo_-by_Edward_Lear_1812-1888.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/1/14/Cacatua_galerita_-Plyctolophus_galeritus_Greater_Sulphur-crested_Cockatoo_-by_Edward_Lear_1812-1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `b74aecaa9f29bec36cda8768f5751cf3b756aed6b0d14c32aa1465d28476bd78` |
+| Visible credit | Photo: Edward Lear / Public domain (Wikimedia Commons) |
+| Fact | This large white cockatoo with a sulphur-yellow crest is native to Australia, New Guinea, and some Indonesian islands. |
+| Fact source | https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo |
+| Fact checked | 2026-12-28 |
+
+### Secretarybird (`secretarybird`)
+
+| Field | Value |
+|---|---|
+| Local filename | `secretarybird.webp` |
+| Source photograph | `_source-images/animals/secretarybird.jpg` |
+| Category | birds |
+| Author | Alandmanson |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ASecretarybird_2011_11_27_5815.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/c/cf/Secretarybird_2011_11_27_5815.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `01fb5ceef267774b5b8b2ffe69a44138b3d66a74ad1ba9a43e77a65fc20b534b` |
+| Visible credit | Photo: Alandmanson / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Adult weight: about 4.1 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Secretarybird |
+| Fact checked | 2026-11-29 |
+
+### Spotted hyena (`spotted-hyena`)
+
+| Field | Value |
+|---|---|
+| Local filename | `spotted-hyena.webp` |
+| Source photograph | `_source-images/animals/spotted-hyena.jpg` |
+| Category | mammals |
+| Author | Charles J. Sharp |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ASpotted_hyena_%28Crocuta_crocuta%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `701194ac6aca46e8619a2527c3310570795fbe88d645018109a2a9a1905f967d` |
+| Visible credit | Photo: Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Its widespread range and large population, estimated at 27,000 to 47,000 individuals, mean the spotted hyena is not yet threatened, though numbers are falling outside protected areas. |
+| Fact source | https://en.wikipedia.org/wiki/Spotted_hyena |
+| Fact checked | 2026-12-28 |
+
+### Grévy's zebra (`grévy-zebra`)
+
+| Field | Value |
+|---|---|
+| Local filename | `grévy-zebra.webp` |
+| Source photograph | `_source-images/animals/grévy-zebra.jpg` |
+| Category | mammals |
+| Author | Mike Pennington |
+| Licence | CC BY-SA 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AGr%C3%A9vy%27s_Zebra_%28Equus_grevyi%29_at_Chester_Zoo_-_geograph.org.uk_-_5355343.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/a/af/Gr%C3%A9vy%27s_Zebra_%28Equus_grevyi%29_at_Chester_Zoo_-_geograph.org.uk_-_5355343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `2bff8c6a4956f5bc98d450b348ce473ce83eff65ed96f93b6f01fb3cff5ad39a` |
+| Visible credit | Photo: Mike Pennington / CC BY-SA 2.0 (Wikimedia Commons) |
+| Fact | Grévy's zebra, also called the imperial zebra, is the largest living wild equid and the most threatened of the three zebra species. |
+| Fact source | https://en.wikipedia.org/wiki/Grévy's_zebra |
+| Fact checked | 2026-12-28 |
+
+### White rhinoceros (`white-rhinoceros`)
+
+| Field | Value |
+|---|---|
+| Local filename | `white-rhinoceros.webp` |
+| Source photograph | `_source-images/animals/white-rhinoceros.jpg` |
+| Category | mammals |
+| Author | Jebulon |
+| Licence | CC0 1.0 |
+| Licence URL | http://creativecommons.org/publicdomain/zero/1.0/deed.en |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ACeratotherium_simum_white_Rhinoceros_blanc_female_MNHN.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/6/67/Ceratotherium_simum_white_Rhinoceros_blanc_female_MNHN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `fd52eb39cd0bae5bd15fc1c42b00ac741abd874fd1b671005497cb99c1241463` |
+| Visible credit | Photo: Jebulon / CC0 1.0 (Wikimedia Commons) |
+| Fact | It has a wide, flat mouth adapted for grazing and is the most social of all rhino species, living in small groups. |
+| Fact source | https://en.wikipedia.org/wiki/White_rhinoceros |
+| Fact checked | 2026-12-28 |
+
+### Black rhinoceros (`black-rhinoceros`)
+
+| Field | Value |
+|---|---|
+| Local filename | `black-rhinoceros.webp` |
+| Source photograph | `_source-images/animals/black-rhinoceros.jpg` |
+| Category | mammals |
+| Author | Axel Tschentscher |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ABlack_Rhinoceros_During_Sunset_2019-07-23.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/2/27/Black_Rhinoceros_During_Sunset_2019-07-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `ba5c63963c94f9650470ebae85b053fa72767bb4b0173de68a101629ad0cf9d9` |
+| Visible credit | Photo: Axel Tschentscher / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Although called black, its colours vary from brown to grey, and it is distinguished from the white rhino by its hooked, prehensile upper lip. |
+| Fact source | https://en.wikipedia.org/wiki/Black_rhinoceros |
+| Fact checked | 2026-12-28 |
+
+### Malayan tapir (`malayan-tapir`)
+
+| Field | Value |
+|---|---|
+| Local filename | `malayan-tapir.webp` |
+| Source photograph | `_source-images/animals/malayan-tapir.jpg` |
+| Category | mammals |
+| Author | No machine-readable author provided. Sasha Kopf assumed (based on copyright claims). |
+| Licence | CC BY 2.5 |
+| Licence URL | https://creativecommons.org/licenses/by/2.5 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AMalayan_Tapir_standing_profile.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/3/35/Malayan_Tapir_standing_profile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `c877a8fc0f42b423ecf9afaa07fe4485ebf21b58e4a1b08b14ba0d060e338b2b` |
+| Visible credit | Photo: No machine-readable author provided. Sasha Kopf assumed (based on copyright claims). / CC BY 2.5 (Wikimedia Commons) |
+| Fact | It has been listed as Endangered on the IUCN Red List since 2008, as the wild population is estimated at fewer than 2,500 mature individuals. |
+| Fact source | https://en.wikipedia.org/wiki/Malayan_tapir |
+| Fact checked | 2026-12-28 |
+
+### Chital (`chital`)
+
+| Field | Value |
+|---|---|
+| Local filename | `chital.webp` |
+| Source photograph | `_source-images/animals/chital.jpg` |
+| Category | mammals |
+| Author | Tisha Mukherjee |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AChital_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_01.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/8/85/Chital_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `c17b33cbe940cc98118a5fcb231fd2b7b9d4cddd96404c9c683a4454be1bfa4f` |
+| Visible credit | Photo: Tisha Mukherjee / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The chital, or spotted deer, is native to the Indian subcontinent and is marked by white spots on its rusty-orange coat. |
+| Fact source | https://en.wikipedia.org/wiki/Chital |
+| Fact checked | 2026-12-28 |
+
+### Reindeer (`reindeer`)
+
+| Field | Value |
+|---|---|
+| Local filename | `reindeer.webp` |
+| Source photograph | `_source-images/animals/reindeer.jpg` |
+| Category | mammals |
+| Author | Alexandre Buisse ( Nattfodd ) |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/3.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3A20070818-0001-strolling_reindeer.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/a/af/20070818-0001-strolling_reindeer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `1f8a6425906472eb9b2be6c14099d5de03bccbad4ef14bc8fbb8414220e9b47d` |
+| Visible credit | Photo: Alexandre Buisse ( Nattfodd ) / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | Reindeer (called caribou in North America) are circumpolar herd animals, and both sexes grow antlers — unique among deer. |
+| Fact source | https://en.wikipedia.org/wiki/Reindeer |
+| Fact checked | 2026-12-28 |
+
+### Muskox (`muskox`)
+
+| Field | Value |
+|---|---|
+| Local filename | `muskox.webp` |
+| Source photograph | `_source-images/animals/muskox.jpg` |
+| Category | mammals |
+| Author | Charles J. Sharp |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AMuskox_%28Ovibos_moschatus%29_male_Dovrefjell_3.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/6/6d/Muskox_%28Ovibos_moschatus%29_male_Dovrefjell_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `30af97a3bd86e358c850f6ce9f62c59fdd61630c0e7c24ad06fd04884b03e8f3` |
+| Visible credit | Photo: Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Native to the Arctic, the muskox is noted for its thick coat and the strong odour emitted by males during the seasonal rut. |
+| Fact source | https://en.wikipedia.org/wiki/Muskox |
+| Fact checked | 2026-12-28 |
+
+### Dromedary (`dromedary`)
+
+| Field | Value |
+|---|---|
+| Local filename | `dromedary.webp` |
+| Source photograph | `_source-images/animals/dromedary.jpg` |
+| Category | mammals |
+| Author | Clément Bardot |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ADromedary_in_Thar_desert.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/9/90/Dromedary_in_Thar_desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `90e48e9cd69b26239f7712775dc7c40dedc3d8b9ca2b3f59b3dbd799261e0b26` |
+| Visible credit | Photo: Clément Bardot / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | Adult weight: about 475 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Dromedary |
+| Fact checked | 2026-11-29 |
+
+### Alpaca (`alpaca`)
+
+| Field | Value |
+|---|---|
+| Local filename | `alpaca.webp` |
+| Source photograph | `_source-images/animals/alpaca.jpg` |
+| Category | mammals |
+| Author | Someone35 |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/3.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AAlpaca_in_the_Alpacas_farm_near_Mitzpe_Ramon%2C_Israel.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/1/14/Alpaca_in_the_Alpacas_farm_near_Mitzpe_Ramon%2C_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `71b8389acdb72cd5e84f6373408d940951292a736fe19c06d11ca92398ae311c` |
+| Visible credit | Photo: Someone35 / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | Traditionally alpacas were kept in herds that grazed on the level heights of the Andes of southern Peru, western Bolivia, Ecuador, and northern Chile. |
+| Fact source | https://en.wikipedia.org/wiki/Alpaca |
+| Fact checked | 2026-12-28 |
+
+### Common warthog (`warthog`)
+
+| Field | Value |
+|---|---|
+| Local filename | `warthog.webp` |
+| Source photograph | `_source-images/animals/warthog.jpg` |
+| Category | mammals |
+| Author | Charles J. Sharp |
+| Licence | CC BY-SA 4.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/4.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ASouthern_warthog_%28Phacochoerus_africanus_sundevallii%29_male.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/45/Southern_warthog_%28Phacochoerus_africanus_sundevallii%29_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `3ea474abafebaa7dc1908d4c7f994827c1d6e4ca70d65496e62b84970f0ccb70` |
+| Visible credit | Photo: Charles J. Sharp / CC BY-SA 4.0 (Wikimedia Commons) |
+| Fact | The common warthog is a wild member of the pig family found in grassland, savanna, and woodland in sub-Saharan Africa. |
+| Fact source | https://en.wikipedia.org/wiki/Common_warthog |
+| Fact checked | 2026-12-28 |
+
+### Honey badger (`honey-badger`)
+
+| Field | Value |
+|---|---|
+| Local filename | `honey-badger.webp` |
+| Source photograph | `_source-images/animals/honey-badger.jpg` |
+| Category | mammals |
+| Author | Vaughan Leiberum from Cape Town, South Africa |
+| Licence | CC BY 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AHoney_Badger_%282896084483%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/4/4a/Honey_Badger_%282896084483%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `5af9c03061c7022033d96a630fe183b34ae072e6977768c3a480249635134657` |
+| Visible credit | Photo: Vaughan Leiberum from Cape Town, South Africa / CC BY 2.0 (Wikimedia Commons) |
+| Fact | Adult weight: about 12 kg. |
+| Fact source | https://en.wikipedia.org/wiki/Honey_badger |
+| Fact checked | 2026-11-29 |
+
+### Bobcat (`bobcat`)
+
+| Field | Value |
+|---|---|
+| Local filename | `bobcat.webp` |
+| Source photograph | `_source-images/animals/bobcat.jpg` |
+| Category | mammals |
+| Author | No machine-readable author provided. Calibas assumed (based on copyright claims). |
+| Licence | Public domain |
+| Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ABobcat2.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/d/dc/Bobcat2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `d41ac52dc27cb8ce32466033ec8cc9d05a5a968d5bf589e437d53b40526af48c` |
+| Visible credit | Photo: No machine-readable author provided. Calibas assumed (based on copyright claims). / Public domain (Wikimedia Commons) |
+| Fact | Native to North America, the bobcat ranges from southern Canada through most of the contiguous United States to Oaxaca in Mexico. |
+| Fact source | https://en.wikipedia.org/wiki/Bobcat |
+| Fact checked | 2026-12-28 |
+
+### Cougar (`cougar`)
+
+| Field | Value |
+|---|---|
+| Local filename | `cougar.webp` |
+| Source photograph | `_source-images/animals/cougar.jpg` |
+| Category | mammals |
+| Author | Bob Heims, U.S. Army Corps of Engineers |
+| Licence | Public domain |
+| Licence URL | https://creativecommons.org/publicdomain/mark/1.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AUSACE_Cougar_Dam_South_Fork_McKenzie_River.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/5/57/USACE_Cougar_Dam_South_Fork_McKenzie_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `995b333cbc6dedb1573393b568a46cb469720976f4b5e648be7c33ae676522e4` |
+| Visible credit | Photo: Bob Heims, U.S. Army Corps of Engineers / Public domain (Wikimedia Commons) |
+| Fact | The cougar inhabits North, Central and South America, making it the most widely distributed large wild terrestrial mammal in the Western Hemisphere. |
+| Fact source | https://en.wikipedia.org/wiki/Cougar |
+| Fact checked | 2026-12-28 |
+
+### Fishing cat (`fishing-cat`)
+
+| Field | Value |
+|---|---|
+| Local filename | `fishing-cat.webp` |
+| Source photograph | `_source-images/animals/fishing-cat.jpg` |
+| Category | mammals |
+| Author | No machine-readable author provided. Mike R assumed (based on copyright claims). |
+| Licence | CC BY-SA 3.0 |
+| Licence URL | http://creativecommons.org/licenses/by-sa/3.0/ |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AFishing_Cat_%28Prionailurus_viverrinus%29_at_the_San_Diego_zoo.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/e/ec/Fishing_Cat_%28Prionailurus_viverrinus%29_at_the_San_Diego_zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `f39c57366ae507ab8c277408156be3695a4c9e5b25ae6f076e853ef9396fad5f` |
+| Visible credit | Photo: No machine-readable author provided. Mike R assumed (based on copyright claims). / CC BY-SA 3.0 (Wikimedia Commons) |
+| Fact | It has a deep yellowish-grey fur with black lines and spots, and unlike most cats it is a strong swimmer that hunts fish. |
+| Fact source | https://en.wikipedia.org/wiki/Fishing_cat |
+| Fact checked | 2026-12-28 |
+
+### Black-handed spider monkey (`black-handed-spider-monkey`)
+
+| Field | Value |
+|---|---|
+| Local filename | `black-handed-spider-monkey.webp` |
+| Source photograph | `_source-images/animals/black-handed-spider-monkey.jpg` |
+| Category | mammals |
+| Author | Brian Gratwicke |
+| Licence | CC BY 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AAteles_geoffroyi_Black-handed_Spider_Monkey.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/6/68/Ateles_geoffroyi_Black-handed_Spider_Monkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `18996c5edf35f73a9c2728456c0c0ca59a22501d5babf33e61a56aca0aee7fde` |
+| Visible credit | Photo: Brian Gratwicke / CC BY 2.0 (Wikimedia Commons) |
+| Fact | The black-handed spider monkey moves through the canopy by brachiation, using its long limbs and prehensile tail like a fifth hand. |
+| Fact source | https://en.wikipedia.org/wiki/Black-handed_spider_monkey |
+| Fact checked | 2026-12-28 |
+
+### Hamadryas baboon (`hamadryas-baboon`)
+
+| Field | Value |
+|---|---|
+| Local filename | `hamadryas-baboon.webp` |
+| Source photograph | `_source-images/animals/hamadryas-baboon.jpg` |
+| Category | mammals |
+| Author | Sebastian Bergmann from Siegburg, Germany |
+| Licence | CC BY-SA 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by-sa/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3APapio_hamadryas.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/0/03/Papio_hamadryas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `189321f370f3536ee5a5241ac336688339a767fc8c6a48b28c6886a9c41a5e37` |
+| Visible credit | Photo: Sebastian Bergmann from Siegburg, Germany / CC BY-SA 2.0 (Wikimedia Commons) |
+| Fact | The hamadryas baboon lives in semi-arid areas of the Horn of Africa and the southwestern tip of the Arabian Peninsula, in a multilevel society unusual among baboons. |
+| Fact source | https://en.wikipedia.org/wiki/Hamadryas_baboon |
+| Fact checked | 2026-12-28 |
+
+### Eastern chipmunk (`eastern-chipmunk`)
+
+| Field | Value |
+|---|---|
+| Local filename | `eastern-chipmunk.webp` |
+| Source photograph | `_source-images/animals/eastern-chipmunk.jpg` |
+| Category | mammals |
+| Author | Gilles Gonthier |
+| Licence | CC BY 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3ATamia_ray%C3%A9_--_Eastern_chipmunk.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/a/a9/Tamia_ray%C3%A9_--_Eastern_chipmunk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `9bdbc9318e6f1e3dbab311ab69ed2ad3338da1ef3ef58fa2ae6ea6473ebdf98b` |
+| Visible credit | Photo: Gilles Gonthier / CC BY 2.0 (Wikimedia Commons) |
+| Fact | The eastern chipmunk is a small striped rodent found in eastern North America, and it hoards food in burrows for the winter. |
+| Fact source | https://en.wikipedia.org/wiki/Eastern_chipmunk |
+| Fact checked | 2026-12-28 |
+
+### Virginia opossum (`virginia-opossum`)
+
+| Field | Value |
+|---|---|
+| Local filename | `virginia-opossum.webp` |
+| Source photograph | `_source-images/animals/virginia-opossum.jpg` |
+| Category | mammals |
+| Author | Melissa McMasters from Memphis, TN, United States |
+| Licence | CC BY 2.0 |
+| Licence URL | https://creativecommons.org/licenses/by/2.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AVirginia_opossum_%2824359588633%29.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/d/d8/Virginia_opossum_%2824359588633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-11-29 |
+| SHA-256 | `78cfdc89b70c8d95184d044ff73a1045e5b1ad8c625ced7f28c0acf0e373c9be` |
+| Visible credit | Photo: Melissa McMasters from Memphis, TN, United States / CC BY 2.0 (Wikimedia Commons) |
+| Fact | Commonly called the possum, it is a solitary nocturnal marsupial about the size of a house cat and the only marsupial found in North America. |
+| Fact source | https://en.wikipedia.org/wiki/Virginia_opossum |
+| Fact checked | 2026-12-28 |
+
+### Striped skunk (`striped-skunk`)
+
+| Field | Value |
+|---|---|
+| Local filename | `striped-skunk.webp` |
+| Source photograph | `_source-images/animals/striped-skunk.jpg` |
+| Category | mammals |
+| Author | http://www.birdphotos.com |
+| Licence | CC BY 3.0 |
+| Licence URL | https://creativecommons.org/licenses/by/3.0 |
+| Source / file page | https://commons.wikimedia.org/wiki/File%3AStriped_Skunk.jpg |
+| Original file URL | https://upload.wikimedia.org/wikipedia/commons/5/57/Striped_Skunk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original |
+| Adaptation | Scaled from the original file. The published file is a WebP derivative, scaled to at most 1200px wide. |
+| Download date | 2026-12-28 |
+| SHA-256 | `60b2e57873eeba148c25570caddaf19e38add08b961731135e32c6249d0b3a0c` |
+| Visible credit | Photo: http://www.birdphotos.com / CC BY 3.0 (Wikimedia Commons) |
+| Fact | A short fact has not been verified for this entry. |
+| Fact source | https://en.wikipedia.org/wiki/Striped_skunk |
+| Fact checked | 2026-12-28 |
 

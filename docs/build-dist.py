@@ -123,8 +123,8 @@ def verify() -> list[str]:
             if image.stat().st_size > 150_000:
                 errors.append(f"og:image JPEG over 150KB: {image.name} {image.stat().st_size} bytes")
     webps = list((DIST / "assets" / "animals").glob("*.webp")) if (DIST / "assets" / "animals").exists() else []
-    if len(webps) != 102:
-        errors.append(f"expected 102 WebP files in dist/assets/animals, found {len(webps)}")
+    if len(webps) != 142:
+        errors.append(f"expected 142 WebP files in dist/assets/animals, found {len(webps)}")
     overs = [p for p in webps if p.stat().st_size > 150_000]
     if overs:
         errors.append("WebP over 150KB: " + ", ".join(p.name for p in overs))

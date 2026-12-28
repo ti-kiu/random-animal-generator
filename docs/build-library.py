@@ -29,7 +29,7 @@ UA = (
 API = "https://commons.wikimedia.org/w/api.php"
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 SLEEP = 0.25
-TODAY = "2026-11-29"
+TODAY = "2026-12-28"
 
 ALLOWED_LICENSE_RE = re.compile(
     r"^(public domain|pdm|pd[- ]?us|cc0|cc-zero|cc[_ -]?by(?:-sa)?(?:\s+\d(?:\.\d)?)?)$",
@@ -145,6 +145,48 @@ ANIMALS: list[tuple] = [
     ("thylacine", "Thylacine", "extinct", "File:Thylacinus.jpg", "Thylacinus cynocephalus"),
     ("passenger-pigeon", "Passenger pigeon", "extinct", "File:Passenger Pigeon (5067627056).jpg", "Ectopistes migratorius"),
     ("great-auk", "Great auk", "extinct", "File:Great auk with egg, Natural History Museum, London.JPG", "Pinguinus impennis"),
+    # ---- 2026-12-28 expansion: birds 20 -> 40 ----
+    ("red-tailed-hawk", "Red-tailed hawk", "birds", "File:Red-tailed Hawk (Buteo jamaicensis).jpg", "Buteo jamaicensis"),
+    ("great-blue-heron", "Great blue heron", "birds", "File:Great blue heron -natures pics.jpg", "Ardea herodias"),
+    ("great-egret", "Great egret", "birds", "File:Great Egret (Ardea alba) - NZ.jpg", "Ardea alba"),
+    ("barn-swallow", "Barn swallow", "birds", "File:Barn Swallow (Hirundo rustica) 1.jpg", "Hirundo rustica"),
+    ("snowy-owl", "Snowy owl", "birds", "File:Bubo scandiacus 20060117.jpg", "Bubo scandiacus"),
+    ("turkey-vulture", "Turkey vulture", "birds", "File:Turkey Vulture 20090718 3.jpg", "Cathartes aura"),
+    ("wood-duck", "Wood duck", "birds", "File:Wood duck (Aix sponsa) male.jpg", "Aix sponsa"),
+    ("whooping-crane", "Whooping crane", "birds", "File:Whooping Crane - Florida - USA 01.jpg", "Grus americana"),
+    ("barred-owl", "Barred owl", "birds", "File:Barred Owl (Strix varia) 2.jpg", "Strix varia"),
+    ("emu", "Emu", "birds", "File:Emu male with chicks.jpg", "Dromaius novaehollandiae"),
+    ("southern-cassowary", "Southern cassowary", "birds", "File:Casuarius casuarius -Melbourne Zoo, Australia-8a.jpg", "Casuarius casuarius"),
+    ("white-stork", "White stork", "birds", "File:Weißstorch - White Stork.jpg", "Ciconia ciconia"),
+    ("common-cuckoo", "Common cuckoo", "birds", "File:Cuculus canorus 1 Mihailo教会, Belgrade, Serbia.jpg", "Cuculus canorus"),
+    ("eurasian-magpie", "Eurasian magpie", "birds", "File:Eurasian Magpie (Pica pica) 1.jpg", "Pica pica"),
+    ("black-capped-chickadee", "Black-capped chickadee", "birds", "File:Poecile-atricapilla-001.jpg", "Poecile atricapillus"),
+    ("northern-cardinal", "Northern cardinal", "birds", "File:Northern Cardinal male.jpeg", "Cardinalis cardinalis"),
+    ("american-robin", "American robin", "birds", "File:Turdus migratorius 0.jpg", "Turdus migratorius"),
+    ("scarlet-macaw", "Scarlet macaw", "birds", "File:Ara macao -two at Lowry Park Zoo-8a-4c.jpg", "Ara macao"),
+    ("sulphur-crested-cockatoo", "Sulphur-crested cockatoo", "birds", "File:Cacatua galerita -Canberra, Australia-8.jpg", "Cacatua galerita"),
+    ("secretarybird", "Secretarybird", "birds", "File:Sagittarius serpentarius -Etosha-8.jpg", "Sagittarius serpentarius"),
+    # ---- 2026-12-28 expansion: mammals 40 -> 60 ----
+    ("spotted-hyena", "Spotted hyena", "mammals", "File:Spotted Hyaena (Crocuta crocuta).jpg", "Crocuta crocuta"),
+    ("grévy-zebra", "Grévy's zebra", "mammals", "File:Equus grevyi 01.jpg", "Equus grevyi"),
+    ("white-rhinoceros", "White rhinoceros", "mammals", "File:Ceratotherium simum 4.jpg", "Ceratotherium simum"),
+    ("black-rhinoceros", "Black rhinoceros", "mammals", "File:Diceros bicornis.jpg", "Diceros bicornis"),
+    ("malayan-tapir", "Malayan tapir", "mammals", "File:Malayan Tapir 3.jpg", "Tapirus indicus"),
+    ("chital", "Chital", "mammals", "File:Chital (Axis axis) Nagarhole.jpg", "Axis axis"),
+    ("reindeer", "Reindeer", "mammals", "File:Renntier im Schnee.jpg", "Rangifer tarandus"),
+    ("muskox", "Muskox", "mammals", "File:Musk ox 2004-10-21.jpg", "Ovibos moschatus"),
+    ("dromedary", "Dromedary", "mammals", "File:Camelus dromedarius 01.jpg", "Camelus dromedarius"),
+    ("alpaca", "Alpaca", "mammals", "File:Alpaca a Huacaya.jpg", "Vicugna pacos"),
+    ("warthog", "Common warthog", "mammals", "File:Phacochoerus africanus (Temminck).jpg", "Phacochoerus africanus"),
+    ("honey-badger", "Honey badger", "mammals", "File:Mellivora capensis (cropped).jpg", "Mellivora capensis"),
+    ("striped-skunk", "Striped skunk", "mammals", "File:Striped skunk Profile.jpg", "Mephitis mephitis"),
+    ("bobcat", "Bobcat", "mammals", "File:Bobcat2.jpg", "Lynx rufus"),
+    ("cougar", "Cougar", "mammals", "File:Cougar mountain lion.jpg", "Puma concolor"),
+    ("fishing-cat", "Fishing cat", "mammals", "File:Fishing Cat (Prionailurus viverrinus).jpg", "Prionailurus viverrinus"),
+    ("black-handed-spider-monkey", "Black-handed spider monkey", "mammals", "File:Ateles geoffroyi -San Diego Zoo-8a.jpg", "Ateles geoffroyi"),
+    ("hamadryas-baboon", "Hamadryas baboon", "mammals", "File:Papio hamadryas.jpg", "Papio hamadryas"),
+    ("eastern-chipmunk", "Eastern chipmunk", "mammals", "File:Eastern chipmunk (Tamias striatus) 2.jpg", "Tamias striatus"),
+    ("virginia-opossum", "Virginia opossum", "mammals", "File:Didelphis virginiana.jpg", "Didelphis virginiana"),
 ]
 
 RED_FOX = {

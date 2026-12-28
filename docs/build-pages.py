@@ -63,8 +63,8 @@ OG_IMAGE = {
 }
 
 CATEGORY_DESCRIPTION = {
-    "mammals": "Random mammal generator: pull one mammal from 40, with a licensed photo and one sourced fact.",
-    "birds": "Random bird generator: pull one bird from 20, with a licensed photo and one sourced fact.",
+    "mammals": "Random mammal generator: pull one mammal from 60, with a licensed photo and one sourced fact.",
+    "birds": "Random bird generator: pull one bird from 40, with a licensed photo and one sourced fact.",
     "ocean": "Random ocean animals: pull one ocean animal from 18, with a licensed photo and one sourced fact.",
     "reptiles": "Random reptile generator: pull one reptile from 12, with a licensed photo and one sourced fact.",
     "extinct": "Extinct animals: pull one extinct animal from 12, with a licensed photo and one sourced fact.",
@@ -379,7 +379,7 @@ def page_shell(title: str, description: str, path: str, body_attrs: str, main: s
 def build_wheel(animals: list[dict]) -> str:
     title = "Animal Wheel — Random Animal Wheel"
     description = (
-        "Spin an animal wheel that draws one animal from a library of 102 licensed pictures, "
+        "Spin an animal wheel that draws one animal from a library of 142 licensed pictures, "
         "each with an English name and one sourced fact."
     )
     main = "\n".join([
@@ -423,7 +423,7 @@ def build_category(key: str, animals: list[dict], title: str, h1: str, grid_titl
 def build_animals(animals: list[dict]) -> str:
     title = "Random Animal List — Animals with Pictures"
     description = (
-        "A random animal list of all 102 animals in this library, with a picture, "
+        "A random animal list of all 142 animals in this library, with a picture, "
         "an English name, a category, and one sourced fact."
     )
     sections = [
@@ -452,9 +452,9 @@ def check_counts(animals: list[dict]) -> list[str]:
     counts: dict[str, int] = {}
     for animal in animals:
         counts[animal["category"]] = counts.get(animal["category"], 0) + 1
-    expected = {"mammals": 40, "birds": 20, "ocean": 18, "reptiles": 12, "extinct": 12}
-    if len(animals) != 102:
-        errors.append(f"expected 102 animals, found {len(animals)}")
+    expected = {"mammals": 60, "birds": 40, "ocean": 18, "reptiles": 12, "extinct": 12}
+    if len(animals) != 142:
+        errors.append(f"expected 142 animals, found {len(animals)}")
     for key, count in expected.items():
         if counts.get(key) != count:
             errors.append(f"expected {count} {key}, found {counts.get(key, 0)}")
